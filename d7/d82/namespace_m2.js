@@ -55,6 +55,7 @@ var namespace_m2 =
       [ "ring_tower_ZZp", "d4/de2/group__rings_ga7579b18152595d75b0bce712fbd605df.html#gga7579b18152595d75b0bce712fbd605dfab5ce038494d6de705c89a252206b82ea", null ],
       [ "ring_old", "d4/de2/group__rings_ga7579b18152595d75b0bce712fbd605df.html#gga7579b18152595d75b0bce712fbd605dfa09f7c113b039c5ad53f2057a27a40ff1", null ]
     ] ],
+    [ "checkPrecision", "d7/d82/namespace_m2_a765435a0eff0e146ac7ab74bd183fa47.html#a765435a0eff0e146ac7ab74bd183fa47", null ],
     [ "coerceToLongIntegerFcn", "d7/d82/namespace_m2_a1bff8563628d682163e6fb44f3185531.html#a1bff8563628d682163e6fb44f3185531", null ],
     [ "findMinimalPolynomial", "d7/d82/namespace_m2_a69670002246cb260befc0da766934f52.html#a69670002246cb260befc0da766934f52", null ],
     [ "get_from_BigComplex", "d7/d82/namespace_m2_a7663574dffc63887a32eebe5d36ff426.html#a7663574dffc63887a32eebe5d36ff426", null ],

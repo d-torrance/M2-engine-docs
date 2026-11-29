@@ -1,5 +1,9 @@
 var NAVTREEINDEX60 =
 {
+"df/dd6/class_lapack_ad2701cde8ce23340c75ab1bbe4d7cafa.html#ad2701cde8ce23340c75ab1bbe4d7cafa":[5,0,164,11],
+"df/dd6/class_lapack_ad9e115c33301489852608fe584598bc5.html#ad9e115c33301489852608fe584598bc5":[5,0,164,42],
+"df/dd6/class_lapack_adc2348c6514e02299fc7a4430f82650b.html#adc2348c6514e02299fc7a4430f82650b":[5,0,164,6],
+"df/dd6/class_lapack_adfab11e25aa4e836ab1ac234fcb05e18.html#adfab11e25aa4e836ab1ac234fcb05e18":[5,0,164,38],
 "df/dd6/class_lapack_ae74929f5765934037c3f3f8551c83754.html#ae74929f5765934037c3f3f8551c83754":[5,0,164,28],
 "df/dd6/class_lapack_ae85ead8d2367ef4fa7fdb3c485a8b907.html#ae85ead8d2367ef4fa7fdb3c485a8b907":[5,0,164,3],
 "df/dd6/class_lapack_ae8b10ebb47dd9df4fb4117f08be717ab.html#ae8b10ebb47dd9df4fb4117f08be717ab":[5,0,164,20],
@@ -245,9 +249,5 @@ var NAVTREEINDEX60 =
 "functions_vars_m.html":[5,3,2,13],
 "functions_vars_n.html":[5,3,2,14],
 "functions_vars_o.html":[5,3,2,15],
-"functions_vars_p.html":[5,3,2,16],
-"functions_vars_q.html":[5,3,2,17],
-"functions_vars_r.html":[5,3,2,18],
-"functions_vars_s.html":[5,3,2,19],
-"functions_vars_t.html":[5,3,2,20]
+"functions_vars_p.html":[5,3,2,16]
 };

@@ -11,7 +11,7 @@ var searchData=
   ['fabs_8',['fabs',['../d1/d02/namespacempfr_a7af670164065bb2be4855f16210e6572.html#a7af670164065bb2be4855f16210e6572',1,'mpfr']]],
   ['fac_5fui_9',['fac_ui',['../d1/d02/namespacempfr_ad87bcc4e99851be74175715a30ec1c27.html#ad87bcc4e99851be74175715a30ec1c27',1,'mpfr']]],
   ['facet_5fcompare_10',['facet_compare',['../d5/d82/class_monomial_order_matrix_ace260965c5a27d2cfbeedf5325e6f0e7.html#ace260965c5a27d2cfbeedf5325e6f0e7',1,'MonomialOrderMatrix']]],
-  ['factorygoodring_11',['factoryGoodRing',['../d2/dc2/factory_8cpp_af5df7692900ec0c9d27739d04f70055d.html#af5df7692900ec0c9d27739d04f70055d',1,'factory.cpp']]],
+  ['factorygoodring_11',['factoryGoodRing',['../d2/dc2/factory_8cpp_aff0ed98846affc9f09c9faa06f3ab010.html#aff0ed98846affc9f09c9faa06f3ab010',1,'factoryGoodRing(const PolynomialRing *P):&#160;factory.cpp'],['../de/d06/factory_8h_aff0ed98846affc9f09c9faa06f3ab010.html#aff0ed98846affc9f09c9faa06f3ab010',1,'factoryGoodRing(const PolynomialRing *P):&#160;factory.cpp']]],
   ['fastallocator_12',['FastAllocator',['../d1/df2/class_b_i_basis_1_1_fast_allocator_a53aca6186ccf8d001b8060e06a53f831.html#a53aca6186ccf8d001b8060e06a53f831',1,'BIBasis::FastAllocator']]],
   ['ff_5flucomputation_13',['FF_LUComputation',['../d7/db4/class_f_f___l_u_computation_af9a441eda248b3300d8ea5b7f5701137.html#af9a441eda248b3300d8ea5b7f5701137',1,'FF_LUComputation']]],
   ['field_14',['field',['../da/d73/class_m2_1_1_a_ring_z_zp_f_f_p_a_c_k_a80e10a34ce658cf2c9d0d16108210e38.html#a80e10a34ce658cf2c9d0d16108210e38',1,'M2::ARingZZpFFPACK']]],

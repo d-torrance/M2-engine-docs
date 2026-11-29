@@ -1,5 +1,9 @@
 var NAVTREEINDEX61 =
 {
+"functions_vars_q.html":[5,3,2,17],
+"functions_vars_r.html":[5,3,2,18],
+"functions_vars_s.html":[5,3,2,19],
+"functions_vars_t.html":[5,3,2,20],
 "functions_vars_u.html":[5,3,2,21],
 "functions_vars_v.html":[5,3,2,22],
 "functions_vars_w.html":[5,3,2,23],

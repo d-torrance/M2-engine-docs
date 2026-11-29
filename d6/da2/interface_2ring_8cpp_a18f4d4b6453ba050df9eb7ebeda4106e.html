@@ -107,25 +107,25 @@ $(function(){initNavTree('d6/da2/interface_2ring_8cpp_a18f4d4b6453ba050df9eb7ebe
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html#l00133">133</a> of file <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html">ring.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  134</span>{</div>
-<div class="line"><span class="lineno">  135</span>  (void) K;</div>
-<div class="line"><span class="lineno">  136</span>  (void) M;</div>
-<div class="line"><span class="lineno">  137</span><span class="preprocessor">#if 0</span></div>
-<div class="line"><span class="lineno">  138</span>  <span class="comment">//TODO: MES, this function has not yet been implemented, or even placed in ring.h</span></div>
-<div class="line"><span class="lineno">  139</span>  <span class="keywordflow">try</span> {</div>
-<div class="line"><span class="lineno">  140</span>    <span class="keyword">const</span> DividedPowerRing * <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a> = 0;  <span class="comment">// DividedPowerRing::create(K,M);</span></div>
-<div class="line"><span class="lineno">  141</span>    <a class="code hl_function" href="../../db/de9/finalize_8cpp_a983529769b4c8c9deaff15dcca5f50c5.html#a983529769b4c8c9deaff15dcca5f50c5">intern_polyring</a>(<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>);</div>
-<div class="line"><span class="lineno">  142</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>;</div>
-<div class="line"><span class="lineno">  143</span>  }</div>
-<div class="line"><span class="lineno">  144</span>  <span class="keywordflow">catch</span> (<span class="keyword">const</span> <a class="code hl_struct" href="../../da/dbb/structexc_1_1engine__error.html">exc::engine_error</a>&amp; e) {</div>
-<div class="line"><span class="lineno">  145</span>    <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(e.what());</div>
-<div class="line"><span class="lineno">  146</span>    <span class="keywordflow">return</span> NULL;</div>
-<div class="line"><span class="lineno">  147</span>  }</div>
-<div class="line"><span class="lineno">  148</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  149</span>  <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;not yet implemented&quot;</span>);</div>
-<div class="line"><span class="lineno">  150</span>  <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  151</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html#l00153">153</a> of file <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html">ring.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  154</span>{</div>
+<div class="line"><span class="lineno">  155</span>  (void) K;</div>
+<div class="line"><span class="lineno">  156</span>  (void) M;</div>
+<div class="line"><span class="lineno">  157</span><span class="preprocessor">#if 0</span></div>
+<div class="line"><span class="lineno">  158</span>  <span class="comment">//TODO: MES, this function has not yet been implemented, or even placed in ring.h</span></div>
+<div class="line"><span class="lineno">  159</span>  <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  160</span>    <span class="keyword">const</span> DividedPowerRing * <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a> = 0;  <span class="comment">// DividedPowerRing::create(K,M);</span></div>
+<div class="line"><span class="lineno">  161</span>    <a class="code hl_function" href="../../db/de9/finalize_8cpp_a983529769b4c8c9deaff15dcca5f50c5.html#a983529769b4c8c9deaff15dcca5f50c5">intern_polyring</a>(<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>);</div>
+<div class="line"><span class="lineno">  162</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>;</div>
+<div class="line"><span class="lineno">  163</span>  }</div>
+<div class="line"><span class="lineno">  164</span>  <span class="keywordflow">catch</span> (<span class="keyword">const</span> <a class="code hl_struct" href="../../da/dbb/structexc_1_1engine__error.html">exc::engine_error</a>&amp; e) {</div>
+<div class="line"><span class="lineno">  165</span>    <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(e.what());</div>
+<div class="line"><span class="lineno">  166</span>    <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><span class="lineno">  167</span>  }</div>
+<div class="line"><span class="lineno">  168</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  169</span>  <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;not yet implemented&quot;</span>);</div>
+<div class="line"><span class="lineno">  170</span>  <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  171</span>}</div>
 <div class="ttc" id="afinalize_8cpp_a983529769b4c8c9deaff15dcca5f50c5_html_a983529769b4c8c9deaff15dcca5f50c5"><div class="ttname"><a href="../../db/de9/finalize_8cpp_a983529769b4c8c9deaff15dcca5f50c5.html#a983529769b4c8c9deaff15dcca5f50c5">intern_polyring</a></div><div class="ttdeci">void intern_polyring(const PolynomialRing *G)</div><div class="ttdef"><b>Definition</b> <a href="../../db/de9/finalize_8cpp_source.html#l00081">finalize.cpp:81</a></div></div>
 <div class="ttc" id="am2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67_html_ac9bcbe19995a8140cd4ec61773cd6e67"><div class="ttname"><a href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a></div><div class="ttdeci">const int ERROR</div><div class="ttdef"><b>Definition</b> <a href="../../d4/dcc/m2-mem_8cpp_source.html#l00055">m2-mem.cpp:55</a></div></div>
 <div class="ttc" id="am2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b_html_aeace12b3a5c753d4ece1a0e89acb729b"><div class="ttname"><a href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a></div><div class="ttdeci">VALGRIND_MAKE_MEM_DEFINED &amp; result(result)</div></div>

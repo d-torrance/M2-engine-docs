@@ -117,38 +117,38 @@ $(function(){initNavTree('d6/da2/interface_2ring_8cpp_a4bda1685e4809f8e9b86ed952
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html#l00624">624</a> of file <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html">ring.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  628</span>{</div>
-<div class="line"><span class="lineno">  629</span>  <span class="comment">// returns true if result_poly is actually set</span></div>
-<div class="line"><span class="lineno">  630</span>  <span class="keywordtype">int</span> ret = 1;</div>
-<div class="line"><span class="lineno">  631</span>  fq_nmod_ctx_t ctx;</div>
-<div class="line"><span class="lineno">  632</span>  fmpz_t p;</div>
-<div class="line"><span class="lineno">  633</span>  fmpz_init(p);</div>
-<div class="line"><span class="lineno">  634</span>  fmpz_set_si(p, charac);</div>
-<div class="line"><span class="lineno">  635</span>  <span class="keywordflow">if</span> (!find_random_if_no_conway_poly_available)</div>
-<div class="line"><span class="lineno">  636</span>    ret = _fq_nmod_ctx_init_conway(ctx, p, deg, <span class="stringliteral">&quot;a&quot;</span>);</div>
-<div class="line"><span class="lineno">  637</span>  <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  638</span>    fq_nmod_ctx_init(ctx, p, deg, <span class="stringliteral">&quot;a&quot;</span>);</div>
-<div class="line"><span class="lineno">  639</span> </div>
-<div class="line"><span class="lineno">  640</span>  <span class="keywordflow">if</span> (ret == 0) <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  641</span> </div>
-<div class="line"><span class="lineno">  642</span>  result_poly.resize(deg + 1);</div>
-<div class="line"><span class="lineno">  643</span>  <span class="keywordflow">for</span> (<span class="keywordtype">long</span> i = 0; i &lt;= deg; i++) result_poly[i] = 0;</div>
-<div class="line"><span class="lineno">  644</span>  <span class="keywordflow">for</span> (<span class="keywordtype">long</span> i = 0; i &lt; ctx-&gt;len; i++)</div>
-<div class="line"><span class="lineno">  645</span>    {</div>
-<div class="line"><span class="lineno">  646</span>      <span class="keywordflow">if</span> (ctx-&gt;j[i] &lt; 0 or ctx-&gt;j[i] &gt; deg)</div>
-<div class="line"><span class="lineno">  647</span>        printf(<span class="stringliteral">&quot;error: encountered bad degree\n&quot;</span>);</div>
-<div class="line"><span class="lineno">  648</span>      <span class="comment">// power is ctx-&gt;j[i]</span></div>
-<div class="line"><span class="lineno">  649</span>      <span class="comment">// coeff is ctx-&gt;a[i]</span></div>
-<div class="line"><span class="lineno">  650</span>      result_poly[ctx-&gt;j[i]] = ctx-&gt;a[i];</div>
-<div class="line"><span class="lineno">  651</span>    }</div>
-<div class="line"><span class="lineno">  652</span> </div>
-<div class="line"><span class="lineno">  653</span>  <span class="comment">// printf(&quot;flint GF information:\n&quot;);</span></div>
-<div class="line"><span class="lineno">  654</span>  <span class="comment">// fq_nmod_ctx_print(ctx);</span></div>
-<div class="line"><span class="lineno">  655</span> </div>
-<div class="line"><span class="lineno">  656</span>  fq_nmod_ctx_clear(ctx);</div>
-<div class="line"><span class="lineno">  657</span>  <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  658</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html#l00644">644</a> of file <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html">ring.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  648</span>{</div>
+<div class="line"><span class="lineno">  649</span>  <span class="comment">// returns true if result_poly is actually set</span></div>
+<div class="line"><span class="lineno">  650</span>  <span class="keywordtype">int</span> ret = 1;</div>
+<div class="line"><span class="lineno">  651</span>  fq_nmod_ctx_t ctx;</div>
+<div class="line"><span class="lineno">  652</span>  fmpz_t p;</div>
+<div class="line"><span class="lineno">  653</span>  fmpz_init(p);</div>
+<div class="line"><span class="lineno">  654</span>  fmpz_set_si(p, charac);</div>
+<div class="line"><span class="lineno">  655</span>  <span class="keywordflow">if</span> (!find_random_if_no_conway_poly_available)</div>
+<div class="line"><span class="lineno">  656</span>    ret = _fq_nmod_ctx_init_conway(ctx, p, deg, <span class="stringliteral">&quot;a&quot;</span>);</div>
+<div class="line"><span class="lineno">  657</span>  <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  658</span>    fq_nmod_ctx_init(ctx, p, deg, <span class="stringliteral">&quot;a&quot;</span>);</div>
+<div class="line"><span class="lineno">  659</span> </div>
+<div class="line"><span class="lineno">  660</span>  <span class="keywordflow">if</span> (ret == 0) <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  661</span> </div>
+<div class="line"><span class="lineno">  662</span>  result_poly.resize(deg + 1);</div>
+<div class="line"><span class="lineno">  663</span>  <span class="keywordflow">for</span> (<span class="keywordtype">long</span> i = 0; i &lt;= deg; i++) result_poly[i] = 0;</div>
+<div class="line"><span class="lineno">  664</span>  <span class="keywordflow">for</span> (<span class="keywordtype">long</span> i = 0; i &lt; ctx-&gt;len; i++)</div>
+<div class="line"><span class="lineno">  665</span>    {</div>
+<div class="line"><span class="lineno">  666</span>      <span class="keywordflow">if</span> (ctx-&gt;j[i] &lt; 0 or ctx-&gt;j[i] &gt; deg)</div>
+<div class="line"><span class="lineno">  667</span>        printf(<span class="stringliteral">&quot;error: encountered bad degree\n&quot;</span>);</div>
+<div class="line"><span class="lineno">  668</span>      <span class="comment">// power is ctx-&gt;j[i]</span></div>
+<div class="line"><span class="lineno">  669</span>      <span class="comment">// coeff is ctx-&gt;a[i]</span></div>
+<div class="line"><span class="lineno">  670</span>      result_poly[ctx-&gt;j[i]] = ctx-&gt;a[i];</div>
+<div class="line"><span class="lineno">  671</span>    }</div>
+<div class="line"><span class="lineno">  672</span> </div>
+<div class="line"><span class="lineno">  673</span>  <span class="comment">// printf(&quot;flint GF information:\n&quot;);</span></div>
+<div class="line"><span class="lineno">  674</span>  <span class="comment">// fq_nmod_ctx_print(ctx);</span></div>
+<div class="line"><span class="lineno">  675</span> </div>
+<div class="line"><span class="lineno">  676</span>  fq_nmod_ctx_clear(ctx);</div>
+<div class="line"><span class="lineno">  677</span>  <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  678</span>}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="../../d6/da2/interface_2ring_8cpp_a990cb0985f754db984314fca8b7e9680.html#a990cb0985f754db984314fca8b7e9680">rawConwayPolynomial()</a>.</p>
 

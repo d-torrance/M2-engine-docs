@@ -633,70 +633,69 @@ $(function(){initNavTree('d7/da6/dmat-lu_8hpp_source.html','../../',''); });
 <div class="line"><a id="l00537" name="l00537"></a><span class="lineno">  537</span>  <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; LU.numRows(); i++)</div>
 <div class="line"><a id="l00538" name="l00538"></a><span class="lineno">  538</span>    <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().set_from_long(<span class="keywordtype">id</span>.entry(i, i), 1);</div>
 <div class="line"><a id="l00539" name="l00539"></a><span class="lineno">  539</span> </div>
-<div class="line"><a id="l00540" name="l00540"></a><span class="lineno">  540</span>  <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_af62eb419b81883be17eea4e3b719c47c.html#af62eb419b81883be17eea4e3b719c47c">solve</a>(<span class="keywordtype">id</span>, X);</div>
-<div class="line"><a id="l00541" name="l00541"></a><span class="lineno">  541</span>  <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00542" name="l00542"></a><span class="lineno">  542</span>}</div>
+<div class="line"><a id="l00540" name="l00540"></a><span class="lineno">  540</span>  <span class="keywordflow">return</span> <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_af62eb419b81883be17eea4e3b719c47c.html#af62eb419b81883be17eea4e3b719c47c">solve</a>(<span class="keywordtype">id</span>, X);</div>
+<div class="line"><a id="l00541" name="l00541"></a><span class="lineno">  541</span>}</div>
 </div>
-<div class="line"><a id="l00543" name="l00543"></a><span class="lineno">  543</span> </div>
-<div class="line"><a id="l00544" name="l00544"></a><span class="lineno">  544</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> RingType&gt;</div>
-<div class="foldopen" id="foldopen00545" data-start="{" data-end="}">
-<div class="line"><a id="l00545" name="l00545"></a><span class="lineno"><a class="line" href="../../d8/df6/class_d_mat_lin_alg_a43302d0ac246c77be7f3378c700b12ef.html#a43302d0ac246c77be7f3378c700b12ef">  545</a></span><span class="keywordtype">size_t</span> <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a43302d0ac246c77be7f3378c700b12ef.html#a43302d0ac246c77be7f3378c700b12ef">DMatLinAlg&lt;RingType&gt;::kernel</a>(<a class="code hl_typedef" href="../../d8/df6/class_d_mat_lin_alg_a698cb1f34a995798d48c57de5eb42160.html#a698cb1f34a995798d48c57de5eb42160">Mat</a>&amp; X)</div>
-<div class="line"><a id="l00546" name="l00546"></a><span class="lineno">  546</span>{</div>
-<div class="line"><a id="l00547" name="l00547"></a><span class="lineno">  547</span>  <span class="keyword">const</span> <a class="code hl_typedef" href="../../d8/df6/class_d_mat_lin_alg_a698cb1f34a995798d48c57de5eb42160.html#a698cb1f34a995798d48c57de5eb42160">Mat</a>&amp; LU = <a class="code hl_variable" href="../../d8/df6/class_d_mat_lin_alg_a23dd6a3496d57f9fef54b4432b297dd1.html#a23dd6a3496d57f9fef54b4432b297dd1">mLUObject</a>.LUinPlace();</div>
-<div class="line"><a id="l00548" name="l00548"></a><span class="lineno">  548</span>  <span class="keyword">const</span> std::vector&lt;size_t&gt;&amp; pivotColumns = <a class="code hl_variable" href="../../d8/df6/class_d_mat_lin_alg_a23dd6a3496d57f9fef54b4432b297dd1.html#a23dd6a3496d57f9fef54b4432b297dd1">mLUObject</a>.pivotColumns();</div>
-<div class="line"><a id="l00549" name="l00549"></a><span class="lineno">  549</span> </div>
-<div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span>  <span class="keyword">typename</span> RingType::Element tmp(<a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>()), tmp2(<a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>());</div>
-<div class="line"><a id="l00551" name="l00551"></a><span class="lineno">  551</span> </div>
-<div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span>  <span class="comment">// First, let&#39;s set X to be the correct size:</span></div>
-<div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span>  X.<a class="code hl_function" href="../../da/dc3/class_d_mat_a88d2a242efc934b17d6cc94851000627.html#a88d2a242efc934b17d6cc94851000627">resize</a>(LU.numColumns(), LU.numColumns() - pivotColumns.size());</div>
-<div class="line"><a id="l00554" name="l00554"></a><span class="lineno">  554</span> </div>
-<div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span>  <span class="keywordtype">size_t</span> col = 0;</div>
-<div class="line"><a id="l00556" name="l00556"></a><span class="lineno">  556</span>  <span class="keywordtype">size_t</span> nextpivotidx = 0;</div>
-<div class="line"><a id="l00557" name="l00557"></a><span class="lineno">  557</span>  <span class="keywordtype">size_t</span> nextpivotcol =</div>
-<div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span>      (pivotColumns.size() &gt; 0 ? pivotColumns[0] : LU.numColumns());</div>
-<div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>  <span class="keywordtype">size_t</span> colX = 0;</div>
-<div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>  <span class="keywordflow">while</span> (colX &lt; X.<a class="code hl_function" href="../../da/dc3/class_d_mat_aff91923e882c194ecf16030897933e45.html#aff91923e882c194ecf16030897933e45">numColumns</a>())</div>
-<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>    {</div>
-<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>      <span class="keywordflow">if</span> (col == nextpivotcol)</div>
-<div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>        {</div>
-<div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>          col++;</div>
-<div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span>          nextpivotidx++;</div>
-<div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>          nextpivotcol =</div>
-<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>              (nextpivotidx &lt; pivotColumns.size() ? pivotColumns[nextpivotidx]</div>
-<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>                                                  : LU.numColumns());</div>
-<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>          <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>        }</div>
-<div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>      <span class="comment">// At this point, we are ready to create a column of X.</span></div>
-<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>      <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().set_from_long(X.<a class="code hl_function" href="../../da/dc3/class_d_mat_a430faaf604ffe11bf81a35456acc2e97.html#a430faaf604ffe11bf81a35456acc2e97">entry</a>(col, colX), -1);</div>
-<div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span>      <span class="comment">// Now we loop through and set the elements in the rows of X = pivot</span></div>
-<div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>      <span class="comment">// columns.</span></div>
-<div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>      <span class="keywordflow">for</span> (<span class="keywordtype">long</span> p = nextpivotidx - 1; p &gt;= 0; p--)</div>
-<div class="line"><a id="l00576" name="l00576"></a><span class="lineno">  576</span>        {</div>
-<div class="line"><a id="l00577" name="l00577"></a><span class="lineno">  577</span>          <span class="comment">// set X.entry(pivotColumns[p], colX)</span></div>
-<div class="line"><a id="l00578" name="l00578"></a><span class="lineno">  578</span>          <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().set(tmp, LU.entry(p, col));</div>
-<div class="line"><a id="l00579" name="l00579"></a><span class="lineno">  579</span>          <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = nextpivotidx - 1; i &gt;= p + 1; i--)</div>
-<div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span>            {</div>
-<div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span>              <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().mult(tmp2,</div>
-<div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span>                          LU.entry(p, pivotColumns[i]),</div>
-<div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span>                          X.<a class="code hl_function" href="../../da/dc3/class_d_mat_a430faaf604ffe11bf81a35456acc2e97.html#a430faaf604ffe11bf81a35456acc2e97">entry</a>(pivotColumns[i], colX));</div>
-<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span>              <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().subtract(tmp, tmp, tmp2);</div>
-<div class="line"><a id="l00585" name="l00585"></a><span class="lineno">  585</span>            }</div>
-<div class="line"><a id="l00586" name="l00586"></a><span class="lineno">  586</span>          <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().divide(tmp, tmp, LU.entry(p, pivotColumns[p]));</div>
-<div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>          <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().set(X.<a class="code hl_function" href="../../da/dc3/class_d_mat_a430faaf604ffe11bf81a35456acc2e97.html#a430faaf604ffe11bf81a35456acc2e97">entry</a>(pivotColumns[p], colX), tmp);</div>
-<div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span>        }</div>
-<div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span>      colX++;</div>
-<div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span>      col++;</div>
-<div class="line"><a id="l00591" name="l00591"></a><span class="lineno">  591</span>    }</div>
-<div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span>  <span class="keywordflow">return</span> X.<a class="code hl_function" href="../../da/dc3/class_d_mat_aff91923e882c194ecf16030897933e45.html#aff91923e882c194ecf16030897933e45">numColumns</a>();</div>
-<div class="line"><a id="l00593" name="l00593"></a><span class="lineno">  593</span>}</div>
+<div class="line"><a id="l00542" name="l00542"></a><span class="lineno">  542</span> </div>
+<div class="line"><a id="l00543" name="l00543"></a><span class="lineno">  543</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> RingType&gt;</div>
+<div class="foldopen" id="foldopen00544" data-start="{" data-end="}">
+<div class="line"><a id="l00544" name="l00544"></a><span class="lineno"><a class="line" href="../../d8/df6/class_d_mat_lin_alg_a43302d0ac246c77be7f3378c700b12ef.html#a43302d0ac246c77be7f3378c700b12ef">  544</a></span><span class="keywordtype">size_t</span> <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a43302d0ac246c77be7f3378c700b12ef.html#a43302d0ac246c77be7f3378c700b12ef">DMatLinAlg&lt;RingType&gt;::kernel</a>(<a class="code hl_typedef" href="../../d8/df6/class_d_mat_lin_alg_a698cb1f34a995798d48c57de5eb42160.html#a698cb1f34a995798d48c57de5eb42160">Mat</a>&amp; X)</div>
+<div class="line"><a id="l00545" name="l00545"></a><span class="lineno">  545</span>{</div>
+<div class="line"><a id="l00546" name="l00546"></a><span class="lineno">  546</span>  <span class="keyword">const</span> <a class="code hl_typedef" href="../../d8/df6/class_d_mat_lin_alg_a698cb1f34a995798d48c57de5eb42160.html#a698cb1f34a995798d48c57de5eb42160">Mat</a>&amp; LU = <a class="code hl_variable" href="../../d8/df6/class_d_mat_lin_alg_a23dd6a3496d57f9fef54b4432b297dd1.html#a23dd6a3496d57f9fef54b4432b297dd1">mLUObject</a>.LUinPlace();</div>
+<div class="line"><a id="l00547" name="l00547"></a><span class="lineno">  547</span>  <span class="keyword">const</span> std::vector&lt;size_t&gt;&amp; pivotColumns = <a class="code hl_variable" href="../../d8/df6/class_d_mat_lin_alg_a23dd6a3496d57f9fef54b4432b297dd1.html#a23dd6a3496d57f9fef54b4432b297dd1">mLUObject</a>.pivotColumns();</div>
+<div class="line"><a id="l00548" name="l00548"></a><span class="lineno">  548</span> </div>
+<div class="line"><a id="l00549" name="l00549"></a><span class="lineno">  549</span>  <span class="keyword">typename</span> RingType::Element tmp(<a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>()), tmp2(<a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>());</div>
+<div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span> </div>
+<div class="line"><a id="l00551" name="l00551"></a><span class="lineno">  551</span>  <span class="comment">// First, let&#39;s set X to be the correct size:</span></div>
+<div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span>  X.<a class="code hl_function" href="../../da/dc3/class_d_mat_a88d2a242efc934b17d6cc94851000627.html#a88d2a242efc934b17d6cc94851000627">resize</a>(LU.numColumns(), LU.numColumns() - pivotColumns.size());</div>
+<div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span> </div>
+<div class="line"><a id="l00554" name="l00554"></a><span class="lineno">  554</span>  <span class="keywordtype">size_t</span> col = 0;</div>
+<div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span>  <span class="keywordtype">size_t</span> nextpivotidx = 0;</div>
+<div class="line"><a id="l00556" name="l00556"></a><span class="lineno">  556</span>  <span class="keywordtype">size_t</span> nextpivotcol =</div>
+<div class="line"><a id="l00557" name="l00557"></a><span class="lineno">  557</span>      (pivotColumns.size() &gt; 0 ? pivotColumns[0] : LU.numColumns());</div>
+<div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span>  <span class="keywordtype">size_t</span> colX = 0;</div>
+<div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>  <span class="keywordflow">while</span> (colX &lt; X.<a class="code hl_function" href="../../da/dc3/class_d_mat_aff91923e882c194ecf16030897933e45.html#aff91923e882c194ecf16030897933e45">numColumns</a>())</div>
+<div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>    {</div>
+<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>      <span class="keywordflow">if</span> (col == nextpivotcol)</div>
+<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>        {</div>
+<div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>          col++;</div>
+<div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>          nextpivotidx++;</div>
+<div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span>          nextpivotcol =</div>
+<div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>              (nextpivotidx &lt; pivotColumns.size() ? pivotColumns[nextpivotidx]</div>
+<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>                                                  : LU.numColumns());</div>
+<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>          <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>        }</div>
+<div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>      <span class="comment">// At this point, we are ready to create a column of X.</span></div>
+<div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>      <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().set_from_long(X.<a class="code hl_function" href="../../da/dc3/class_d_mat_a430faaf604ffe11bf81a35456acc2e97.html#a430faaf604ffe11bf81a35456acc2e97">entry</a>(col, colX), -1);</div>
+<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>      <span class="comment">// Now we loop through and set the elements in the rows of X = pivot</span></div>
+<div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span>      <span class="comment">// columns.</span></div>
+<div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>      <span class="keywordflow">for</span> (<span class="keywordtype">long</span> p = nextpivotidx - 1; p &gt;= 0; p--)</div>
+<div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>        {</div>
+<div class="line"><a id="l00576" name="l00576"></a><span class="lineno">  576</span>          <span class="comment">// set X.entry(pivotColumns[p], colX)</span></div>
+<div class="line"><a id="l00577" name="l00577"></a><span class="lineno">  577</span>          <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().set(tmp, LU.entry(p, col));</div>
+<div class="line"><a id="l00578" name="l00578"></a><span class="lineno">  578</span>          <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = nextpivotidx - 1; i &gt;= p + 1; i--)</div>
+<div class="line"><a id="l00579" name="l00579"></a><span class="lineno">  579</span>            {</div>
+<div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span>              <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().mult(tmp2,</div>
+<div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span>                          LU.entry(p, pivotColumns[i]),</div>
+<div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span>                          X.<a class="code hl_function" href="../../da/dc3/class_d_mat_a430faaf604ffe11bf81a35456acc2e97.html#a430faaf604ffe11bf81a35456acc2e97">entry</a>(pivotColumns[i], colX));</div>
+<div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span>              <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().subtract(tmp, tmp, tmp2);</div>
+<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span>            }</div>
+<div class="line"><a id="l00585" name="l00585"></a><span class="lineno">  585</span>          <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().divide(tmp, tmp, LU.entry(p, pivotColumns[p]));</div>
+<div class="line"><a id="l00586" name="l00586"></a><span class="lineno">  586</span>          <a class="code hl_function" href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">ring</a>().set(X.<a class="code hl_function" href="../../da/dc3/class_d_mat_a430faaf604ffe11bf81a35456acc2e97.html#a430faaf604ffe11bf81a35456acc2e97">entry</a>(pivotColumns[p], colX), tmp);</div>
+<div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>        }</div>
+<div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span>      colX++;</div>
+<div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span>      col++;</div>
+<div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span>    }</div>
+<div class="line"><a id="l00591" name="l00591"></a><span class="lineno">  591</span>  <span class="keywordflow">return</span> X.<a class="code hl_function" href="../../da/dc3/class_d_mat_aff91923e882c194ecf16030897933e45.html#aff91923e882c194ecf16030897933e45">numColumns</a>();</div>
+<div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span>}</div>
 </div>
-<div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span> </div>
-<div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span> </div>
-<div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span><span class="comment">// Local Variables:</span></div>
-<div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span><span class="comment">// compile-command: &quot;make -C $M2BUILDDIR/Macaulay2/e &quot;</span></div>
-<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span><span class="comment">// indent-tabs-mode: nil</span></div>
-<div class="line"><a id="l00600" name="l00600"></a><span class="lineno">  600</span><span class="comment">// End:</span></div>
+<div class="line"><a id="l00593" name="l00593"></a><span class="lineno">  593</span> </div>
+<div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span> </div>
+<div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span><span class="comment">// Local Variables:</span></div>
+<div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span><span class="comment">// compile-command: &quot;make -C $M2BUILDDIR/Macaulay2/e &quot;</span></div>
+<div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span><span class="comment">// indent-tabs-mode: nil</span></div>
+<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span><span class="comment">// End:</span></div>
 </div>
 <div class="ttc" id="a_overflow_test_8cpp_aa07f992d22249e2bef61db62f71671b2_html_aa07f992d22249e2bef61db62f71671b2"><div class="ttname"><a href="../../d1/df6/_overflow_test_8cpp_aa07f992d22249e2bef61db62f71671b2.html#aa07f992d22249e2bef61db62f71671b2">x</a></div><div class="ttdeci">volatile int x</div><div class="ttdef"><b>Definition</b> <a href="../../d1/df6/_overflow_test_8cpp_source.html#l00007">OverflowTest.cpp:7</a></div></div>
 <div class="ttc" id="aclass_d_mat_3_01_m2_1_1_a_ring_g_f_flint_01_4_a5f2e230f7dcb49eaaf30df66da5f24a6_html_a5f2e230f7dcb49eaaf30df66da5f24a6"><div class="ttname"><a href="../../d3/d1d/class_d_mat_3_01_m2_1_1_a_ring_g_f_flint_01_4_a5f2e230f7dcb49eaaf30df66da5f24a6.html#a5f2e230f7dcb49eaaf30df66da5f24a6">DMat&lt; M2::ARingGFFlint &gt;::fq_zech_mat</a></div><div class="ttdeci">const fq_zech_mat_t &amp; fq_zech_mat() const</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dd0/dmat-gf-flint_8hpp_source.html#l00088">dmat-gf-flint.hpp:88</a></div></div>
@@ -711,7 +710,7 @@ $(function(){initNavTree('d7/da6/dmat-lu_8hpp_source.html','../../',''); });
 <div class="ttc" id="aclass_d_mat_lin_alg_a23dd6a3496d57f9fef54b4432b297dd1_html_a23dd6a3496d57f9fef54b4432b297dd1"><div class="ttname"><a href="../../d8/df6/class_d_mat_lin_alg_a23dd6a3496d57f9fef54b4432b297dd1.html#a23dd6a3496d57f9fef54b4432b297dd1">DMatLinAlg::mLUObject</a></div><div class="ttdeci">DMatLUinPlace&lt; RingType &gt; mLUObject</div><div class="ttdef"><b>Definition</b> <a href="#l00029">dmat-lu.hpp:29</a></div></div>
 <div class="ttc" id="aclass_d_mat_lin_alg_a3316836ac31bae1a81a966576fa68580_html_a3316836ac31bae1a81a966576fa68580"><div class="ttname"><a href="../../d8/df6/class_d_mat_lin_alg_a3316836ac31bae1a81a966576fa68580.html#a3316836ac31bae1a81a966576fa68580">DMatLinAlg::DMatLinAlg</a></div><div class="ttdeci">DMatLinAlg(const Mat &amp;A)</div><div class="ttdoc">Copies A into mLU and initializes all fields.</div><div class="ttdef"><b>Definition</b> <a href="#l00097">dmat-lu.hpp:97</a></div></div>
 <div class="ttc" id="aclass_d_mat_lin_alg_a3a4099ee63985ec06748b1fb41992646_html_a3a4099ee63985ec06748b1fb41992646"><div class="ttname"><a href="../../d8/df6/class_d_mat_lin_alg_a3a4099ee63985ec06748b1fb41992646.html#a3a4099ee63985ec06748b1fb41992646">DMatLinAlg::debug_out</a></div><div class="ttdeci">void debug_out()</div><div class="ttdef"><b>Definition</b> <a href="#l00075">dmat-lu.hpp:75</a></div></div>
-<div class="ttc" id="aclass_d_mat_lin_alg_a43302d0ac246c77be7f3378c700b12ef_html_a43302d0ac246c77be7f3378c700b12ef"><div class="ttname"><a href="../../d8/df6/class_d_mat_lin_alg_a43302d0ac246c77be7f3378c700b12ef.html#a43302d0ac246c77be7f3378c700b12ef">DMatLinAlg::kernel</a></div><div class="ttdeci">size_t kernel(Mat &amp;X)</div><div class="ttdef"><b>Definition</b> <a href="#l00545">dmat-lu.hpp:545</a></div></div>
+<div class="ttc" id="aclass_d_mat_lin_alg_a43302d0ac246c77be7f3378c700b12ef_html_a43302d0ac246c77be7f3378c700b12ef"><div class="ttname"><a href="../../d8/df6/class_d_mat_lin_alg_a43302d0ac246c77be7f3378c700b12ef.html#a43302d0ac246c77be7f3378c700b12ef">DMatLinAlg::kernel</a></div><div class="ttdeci">size_t kernel(Mat &amp;X)</div><div class="ttdef"><b>Definition</b> <a href="#l00544">dmat-lu.hpp:544</a></div></div>
 <div class="ttc" id="aclass_d_mat_lin_alg_a47cfff84b2e83952acc264d6dc144f14_html_a47cfff84b2e83952acc264d6dc144f14"><div class="ttname"><a href="../../d8/df6/class_d_mat_lin_alg_a47cfff84b2e83952acc264d6dc144f14.html#a47cfff84b2e83952acc264d6dc144f14">DMatLinAlg::rank</a></div><div class="ttdeci">size_t rank()</div><div class="ttdoc">Output: returns the approximate rank of A (-1 if fails).</div><div class="ttdef"><b>Definition</b> <a href="#l00297">dmat-lu.hpp:297</a></div></div>
 <div class="ttc" id="aclass_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81_html_a5024963fb8ae218765d7a828db1b2e81"><div class="ttname"><a href="../../d8/df6/class_d_mat_lin_alg_a5024963fb8ae218765d7a828db1b2e81.html#a5024963fb8ae218765d7a828db1b2e81">DMatLinAlg::ring</a></div><div class="ttdeci">const RingType &amp; ring() const</div><div class="ttdef"><b>Definition</b> <a href="#l00072">dmat-lu.hpp:72</a></div></div>
 <div class="ttc" id="aclass_d_mat_lin_alg_a64c8480abd0e8eb85a67b77efacb7bfe_html_a64c8480abd0e8eb85a67b77efacb7bfe"><div class="ttname"><a href="../../d8/df6/class_d_mat_lin_alg_a64c8480abd0e8eb85a67b77efacb7bfe.html#a64c8480abd0e8eb85a67b77efacb7bfe">DMatLinAlg::ElementType</a></div><div class="ttdeci">RingType::ElementType ElementType</div><div class="ttdef"><b>Definition</b> <a href="#l00025">dmat-lu.hpp:25</a></div></div>

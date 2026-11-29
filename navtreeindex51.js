@@ -1,5 +1,8 @@
 var NAVTREEINDEX51 =
 {
+"dd/d76/struct_monomial_table_z_z_1_1mon__term.html":[5,0,228,0],
+"dd/d76/struct_monomial_table_z_z_1_1mon__term_a03f5cb7bb18e4cf678892b306c08b911.html#a03f5cb7bb18e4cf678892b306c08b911":[5,0,228,0,4],
+"dd/d76/struct_monomial_table_z_z_1_1mon__term_a093531ca16e523c4165f132570cb177f.html#a093531ca16e523c4165f132570cb177f":[5,0,228,0,1],
 "dd/d76/struct_monomial_table_z_z_1_1mon__term_a4b78dc3344300423705d7dbc380243bd.html#a4b78dc3344300423705d7dbc380243bd":[5,0,228,0,0],
 "dd/d76/struct_monomial_table_z_z_1_1mon__term_a9ab1d0cfbd078b2cba4e3f03fd85ad9a.html#a9ab1d0cfbd078b2cba4e3f03fd85ad9a":[5,0,228,0,3],
 "dd/d76/struct_monomial_table_z_z_1_1mon__term_aca643be66cac981079cd841b8d5dd10d.html#aca643be66cac981079cd841b8d5dd10d":[5,0,228,0,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX51 =
 "dd/dab/class_monomial_info_af1ea3bba8c44f88ac1142bf8e869a71d.html#af1ea3bba8c44f88ac1142bf8e869a71d":[5,0,216,1],
 "dd/dab/class_monomial_info_af29339c2e92d9e7b658a151d17975c5b.html#af29339c2e92d9e7b658a151d17975c5b":[5,0,216,4],
 "dd/dab/class_monomial_info_af84080e02e7a44dcff39d53ffbbd9df7.html#af84080e02e7a44dcff39d53ffbbd9df7":[5,0,216,37],
-"dd/dab/class_monomial_info_afe93be33bdb774bd544468f107318c5f.html#afe93be33bdb774bd544468f107318c5f":[5,0,216,42],
-"dd/db6/aring-_z_zp-flint_8cpp.html":[6,0,0,0,1,33],
-"dd/db6/aring-_z_zp-flint_8cpp_source.html":[6,0,0,0,1,33],
-"dd/db9/structnewf4_1_1_hash_table_stats.html":[4,0,7,7]
+"dd/dab/class_monomial_info_afe93be33bdb774bd544468f107318c5f.html#afe93be33bdb774bd544468f107318c5f":[5,0,216,42]
 };

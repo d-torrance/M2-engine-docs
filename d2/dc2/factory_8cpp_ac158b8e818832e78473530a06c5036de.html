@@ -62,7 +62,7 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('d2/dc2/factory_8cpp_ab8b884b9e8ccfdea96c57202aea92bbd.html','../../',''); });
+$(function(){initNavTree('d2/dc2/factory_8cpp_ac158b8e818832e78473530a06c5036de.html','../../',''); });
 </script>
 <div id="container">
 <div id="doc-content">
@@ -88,8 +88,8 @@ $(function(){initNavTree('d2/dc2/factory_8cpp_ab8b884b9e8ccfdea96c57202aea92bbd.
 </div>
 
 <div class="contents">
-<a id="ab8b884b9e8ccfdea96c57202aea92bbd" name="ab8b884b9e8ccfdea96c57202aea92bbd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab8b884b9e8ccfdea96c57202aea92bbd">&#9670;&#160;</a></span>coeffMode()</h2>
+<a id="ac158b8e818832e78473530a06c5036de" name="ac158b8e818832e78473530a06c5036de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac158b8e818832e78473530a06c5036de">&#9670;&#160;</a></span>coeffMode()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -100,8 +100,12 @@ $(function(){initNavTree('d2/dc2/factory_8cpp_ab8b884b9e8ccfdea96c57202aea92bbd.
         <tr>
           <td class="memname">enum <a class="el" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681e">factoryCoeffMode</a> coeffMode </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="../../d5/d58/class_polynomial_ring.html">PolynomialRing</a> *</td>          <td class="paramname"><span class="paramname"><em>P</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="../../d5/d58/class_polynomial_ring.html">PolynomialRing</a> *</td>          <td class="paramname"><span class="paramname"><em>P</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/db9/classbool.html">bool</a></td>          <td class="paramname"><span class="paramname"><em>reportErrors</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -112,21 +116,22 @@ $(function(){initNavTree('d2/dc2/factory_8cpp_ab8b884b9e8ccfdea96c57202aea92bbd.
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="../../d2/dc2/factory_8cpp_source.html#l00051">51</a> of file <a class="el" href="../../d2/dc2/factory_8cpp_source.html">factory.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   52</span>{</div>
-<div class="line"><span class="lineno">   53</span>  <span class="keyword">const</span> <a class="code hl_class" href="../../dd/dcf/class_ring.html">Ring</a> *F = P-&gt;<a class="code hl_function" href="../../d5/d58/class_polynomial_ring_a2df3a41ac565c2c2e2662b903dfd29c4.html#a2df3a41ac565c2c2e2662b903dfd29c4">getCoefficientRing</a>();</div>
-<div class="line"><span class="lineno">   54</span>  <span class="comment">// if (F-&gt;cast_to_QQ()) return modeQQ;</span></div>
-<div class="line"><span class="lineno">   55</span>  <span class="keywordflow">if</span> (F-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_ab17d633d9abc0ddad22e829d3e3955fd.html#ab17d633d9abc0ddad22e829d3e3955fd">is_QQ</a>()) <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681ea02e5c3aaf0b1ed696c9a433d5e76ad59">modeQQ</a>;</div>
-<div class="line"><span class="lineno">   56</span>  <span class="keywordflow">if</span> (F-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_a936e5db9bd5557091bf58a4eb85dea7a.html#a936e5db9bd5557091bf58a4eb85dea7a">cast_to_RingZZ</a>()) <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681ea5b05d8993d3b33a29822908bc602c8fc">modeZZ</a>;</div>
-<div class="line"><span class="lineno">   57</span>  <span class="comment">// factory will abort if the characteristic is too large</span></div>
-<div class="line"><span class="lineno">   58</span>  <span class="keywordflow">if</span> (F-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_a7cd0d24169c1a88e6b93f3d7dbcd3387.html#a7cd0d24169c1a88e6b93f3d7dbcd3387">characteristic</a>() &gt; 536870909) {</div>
-<div class="line"><span class="lineno">   59</span>    <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;characteristic is too large (max is 2^29)&quot;</span>);</div>
-<div class="line"><span class="lineno">   60</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681eaeaabf530c7d5eb6d312e31ab4da8b31b">modeError</a>;</div>
-<div class="line"><span class="lineno">   61</span>  }</div>
-<div class="line"><span class="lineno">   62</span>  <span class="keywordflow">if</span> (F-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_add1e694a2f0b834c4708476ec237644e.html#add1e694a2f0b834c4708476ec237644e">isFinitePrimeField</a>()) <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681eab25a0cf7f6d74644277ed182ea0c37c7">modeZn</a>;</div>
-<div class="line"><span class="lineno">   63</span>  <span class="keywordflow">if</span> (F-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_a3d16bc30b0b00f7bd2988de9b012a253.html#a3d16bc30b0b00f7bd2988de9b012a253">isGaloisField</a>()) <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681ea14550dc203aa3cf086802608009b0a37">modeGF</a>;</div>
-<div class="line"><span class="lineno">   64</span>  <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;expected coefficient ring of the form ZZ/n, ZZ, QQ, or GF&quot;</span>);</div>
-<div class="line"><span class="lineno">   65</span>  <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681eaeaabf530c7d5eb6d312e31ab4da8b31b">modeError</a>;</div>
-<div class="line"><span class="lineno">   66</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   53</span>{</div>
+<div class="line"><span class="lineno">   54</span>  <span class="keyword">const</span> <a class="code hl_class" href="../../dd/dcf/class_ring.html">Ring</a> *F = P-&gt;<a class="code hl_function" href="../../d5/d58/class_polynomial_ring_a2df3a41ac565c2c2e2662b903dfd29c4.html#a2df3a41ac565c2c2e2662b903dfd29c4">getCoefficientRing</a>();</div>
+<div class="line"><span class="lineno">   55</span>  <span class="comment">// if (F-&gt;cast_to_QQ()) return modeQQ;</span></div>
+<div class="line"><span class="lineno">   56</span>  <span class="keywordflow">if</span> (F-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_ab17d633d9abc0ddad22e829d3e3955fd.html#ab17d633d9abc0ddad22e829d3e3955fd">is_QQ</a>()) <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681ea02e5c3aaf0b1ed696c9a433d5e76ad59">modeQQ</a>;</div>
+<div class="line"><span class="lineno">   57</span>  <span class="keywordflow">if</span> (F-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_a936e5db9bd5557091bf58a4eb85dea7a.html#a936e5db9bd5557091bf58a4eb85dea7a">cast_to_RingZZ</a>()) <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681ea5b05d8993d3b33a29822908bc602c8fc">modeZZ</a>;</div>
+<div class="line"><span class="lineno">   58</span>  <span class="comment">// factory will abort if the characteristic is too large</span></div>
+<div class="line"><span class="lineno">   59</span>  <span class="keywordflow">if</span> (F-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_a7cd0d24169c1a88e6b93f3d7dbcd3387.html#a7cd0d24169c1a88e6b93f3d7dbcd3387">characteristic</a>() &gt; 536870909) {</div>
+<div class="line"><span class="lineno">   60</span>    <span class="keywordflow">if</span> (reportErrors) <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;characteristic is too large (max is 2^29)&quot;</span>);</div>
+<div class="line"><span class="lineno">   61</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681eaeaabf530c7d5eb6d312e31ab4da8b31b">modeError</a>;</div>
+<div class="line"><span class="lineno">   62</span>  }</div>
+<div class="line"><span class="lineno">   63</span>  <span class="keywordflow">if</span> (F-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_add1e694a2f0b834c4708476ec237644e.html#add1e694a2f0b834c4708476ec237644e">isFinitePrimeField</a>()) <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681eab25a0cf7f6d74644277ed182ea0c37c7">modeZn</a>;</div>
+<div class="line"><span class="lineno">   64</span>  <span class="keywordflow">if</span> (F-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_a3d16bc30b0b00f7bd2988de9b012a253.html#a3d16bc30b0b00f7bd2988de9b012a253">isGaloisField</a>()) <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681ea14550dc203aa3cf086802608009b0a37">modeGF</a>;</div>
+<div class="line"><span class="lineno">   65</span>  <span class="keywordflow">if</span> (reportErrors)</div>
+<div class="line"><span class="lineno">   66</span>    <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;expected coefficient ring of the form ZZ/n, ZZ, QQ, or GF&quot;</span>);</div>
+<div class="line"><span class="lineno">   67</span>  <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681eaeaabf530c7d5eb6d312e31ab4da8b31b">modeError</a>;</div>
+<div class="line"><span class="lineno">   68</span>}</div>
 <div class="ttc" id="aclass_polynomial_ring_a2df3a41ac565c2c2e2662b903dfd29c4_html_a2df3a41ac565c2c2e2662b903dfd29c4"><div class="ttname"><a href="../../d5/d58/class_polynomial_ring_a2df3a41ac565c2c2e2662b903dfd29c4.html#a2df3a41ac565c2c2e2662b903dfd29c4">PolynomialRing::getCoefficientRing</a></div><div class="ttdeci">const Ring * getCoefficientRing() const</div><div class="ttdef"><b>Definition</b> <a href="../../de/d6c/polyring_8hpp_source.html#l00143">polyring.hpp:143</a></div></div>
 <div class="ttc" id="aclass_ring_a3d16bc30b0b00f7bd2988de9b012a253_html_a3d16bc30b0b00f7bd2988de9b012a253"><div class="ttname"><a href="../../dd/dcf/class_ring_a3d16bc30b0b00f7bd2988de9b012a253.html#a3d16bc30b0b00f7bd2988de9b012a253">Ring::isGaloisField</a></div><div class="ttdeci">virtual bool isGaloisField() const</div><div class="ttdef"><b>Definition</b> <a href="../../db/d10/ring_8hpp_source.html#l00134">ring.hpp:134</a></div></div>
 <div class="ttc" id="aclass_ring_a7cd0d24169c1a88e6b93f3d7dbcd3387_html_a7cd0d24169c1a88e6b93f3d7dbcd3387"><div class="ttname"><a href="../../dd/dcf/class_ring_a7cd0d24169c1a88e6b93f3d7dbcd3387.html#a7cd0d24169c1a88e6b93f3d7dbcd3387">Ring::characteristic</a></div><div class="ttdeci">long characteristic() const</div><div class="ttdef"><b>Definition</b> <a href="../../db/d10/ring_8hpp_source.html#l00123">ring.hpp:123</a></div></div>
@@ -143,7 +148,7 @@ $(function(){initNavTree('d2/dc2/factory_8cpp_ab8b884b9e8ccfdea96c57202aea92bbd.
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../dd/dcf/class_ring_a936e5db9bd5557091bf58a4eb85dea7a.html#a936e5db9bd5557091bf58a4eb85dea7a">Ring::cast_to_RingZZ()</a>, <a class="el" href="../../dd/dcf/class_ring_a7cd0d24169c1a88e6b93f3d7dbcd3387.html#a7cd0d24169c1a88e6b93f3d7dbcd3387">Ring::characteristic()</a>, <a class="el" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>, <a class="el" href="../../d5/d58/class_polynomial_ring_a2df3a41ac565c2c2e2662b903dfd29c4.html#a2df3a41ac565c2c2e2662b903dfd29c4">PolynomialRing::getCoefficientRing()</a>, <a class="el" href="../../dd/dcf/class_ring_ab17d633d9abc0ddad22e829d3e3955fd.html#ab17d633d9abc0ddad22e829d3e3955fd">Ring::is_QQ()</a>, <a class="el" href="../../dd/dcf/class_ring_add1e694a2f0b834c4708476ec237644e.html#add1e694a2f0b834c4708476ec237644e">Ring::isFinitePrimeField()</a>, <a class="el" href="../../dd/dcf/class_ring_a3d16bc30b0b00f7bd2988de9b012a253.html#a3d16bc30b0b00f7bd2988de9b012a253">Ring::isGaloisField()</a>, <a class="el" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681eaeaabf530c7d5eb6d312e31ab4da8b31b">modeError</a>, <a class="el" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681ea14550dc203aa3cf086802608009b0a37">modeGF</a>, <a class="el" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681ea02e5c3aaf0b1ed696c9a433d5e76ad59">modeQQ</a>, <a class="el" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681eab25a0cf7f6d74644277ed182ea0c37c7">modeZn</a>, and <a class="el" href="../../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681ea5b05d8993d3b33a29822908bc602c8fc">modeZZ</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../db/d86/structenter__factory_a09a37b083b8cf6c78e2cceb1237e419f.html#a09a37b083b8cf6c78e2cceb1237e419f">enter_factory::enter_factory()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../db/d86/structenter__factory_a09a37b083b8cf6c78e2cceb1237e419f.html#a09a37b083b8cf6c78e2cceb1237e419f">enter_factory::enter_factory()</a>, and <a class="el" href="../../d2/dc2/factory_8cpp_aff0ed98846affc9f09c9faa06f3ab010.html#aff0ed98846affc9f09c9faa06f3ab010">factoryGoodRing()</a>.</p>
 
 </div>
 </div>

@@ -40,7 +40,7 @@ var searchData=
   ['factory_2ecpp_37',['factory.cpp',['../d2/dc2/factory_8cpp.html',1,'']]],
   ['factory_2eh_38',['factory.h',['../de/d06/factory_8h.html',1,'']]],
   ['factorycoeffmode_39',['factoryCoeffMode',['../d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681e',1,'factory.cpp']]],
-  ['factorygoodring_40',['factoryGoodRing',['../d2/dc2/factory_8cpp_af5df7692900ec0c9d27739d04f70055d.html#af5df7692900ec0c9d27739d04f70055d',1,'factory.cpp']]],
+  ['factorygoodring_40',['factoryGoodRing',['../d2/dc2/factory_8cpp_aff0ed98846affc9f09c9faa06f3ab010.html#aff0ed98846affc9f09c9faa06f3ab010',1,'factoryGoodRing(const PolynomialRing *P):&#160;factory.cpp'],['../de/d06/factory_8h_aff0ed98846affc9f09c9faa06f3ab010.html#aff0ed98846affc9f09c9faa06f3ab010',1,'factoryGoodRing(const PolynomialRing *P):&#160;factory.cpp']]],
   ['fastallocator_41',['FastAllocator',['../d1/df2/class_b_i_basis_1_1_fast_allocator.html',1,'BIBasis::FastAllocator'],['../d1/df2/class_b_i_basis_1_1_fast_allocator_a53aca6186ccf8d001b8060e06a53f831.html#a53aca6186ccf8d001b8060e06a53f831',1,'BIBasis::FastAllocator::FastAllocator()']]],
   ['fastindex_42',['fastIndex',['../d0/d65/class_naive_queue_configuration_ab08880c3e3493fb9312531c7e5980fad.html#ab08880c3e3493fb9312531c7e5980fad',1,'NaiveQueueConfiguration::fastIndex'],['../dd/dc4/class_naive_dedup_queue_configuration_a448b099193558462fe0d6344c8691ac2.html#a448b099193558462fe0d6344c8691ac2',1,'NaiveDedupQueueConfiguration::fastIndex']]],
   ['fdegs_5f_43',['Fdegs_',['../d5/d82/class_g_b_weight_af450722fe8c08cb46dd35a90a29689fc.html#af450722fe8c08cb46dd35a90a29689fc',1,'GBWeight']]],

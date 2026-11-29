@@ -122,33 +122,33 @@ $(function(){initNavTree('d6/d42/class_fraction_field_a09db89cf6cc89d729e474a073
 
 <p>Implements <a class="el" href="../../dd/dcf/class_ring_a6d3d042f950ad9d90bb4ac65814789a1.html#a6d3d042f950ad9d90bb4ac65814789a1">Ring</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d79/frac_8cpp_source.html#l00325">325</a> of file <a class="el" href="../../df/d79/frac_8cpp_source.html">frac.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  328</span>{</div>
-<div class="line"><span class="lineno">  329</span>  <span class="comment">// f is an element of frac R = this.  We try to lift it to Rg.</span></div>
-<div class="line"><span class="lineno">  330</span>  <span class="comment">// Step 1: express f as an element g of R_.  Succeeds iff the denominator</span></div>
-<div class="line"><span class="lineno">  331</span>  <span class="comment">//   is a unit in R_ (e.g. a non-zero constant in frac(QQ[x,y,z])).</span></div>
-<div class="line"><span class="lineno">  332</span>  <span class="comment">// Step 2: if Rg == R_, return g; otherwise chain through R_-&gt;lift.</span></div>
-<div class="line"><span class="lineno">  333</span> </div>
-<div class="line"><span class="lineno">  334</span>  frac_elem *h = <a class="code hl_define" href="../../df/d79/frac_8cpp_a25308f7cfef156e37e408289d1f5ee6f.html#a25308f7cfef156e37e408289d1f5ee6f">FRAC_VAL</a>(f);</div>
-<div class="line"><span class="lineno">  335</span>  ring_elem g;</div>
-<div class="line"><span class="lineno">  336</span> </div>
-<div class="line"><span class="lineno">  337</span>  <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;is_equal(h-&gt;<a class="code hl_variable" href="../../d6/d62/structfrac__elem_ad25c31c4a3fda9879b5cf0ef73b49b0c.html#ad25c31c4a3fda9879b5cf0ef73b49b0c">denom</a>, <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;one()))</div>
-<div class="line"><span class="lineno">  338</span>    g = <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;copy(h-&gt;<a class="code hl_variable" href="../../d6/d62/structfrac__elem_a9f845989d42942789cf19281b5bd7e09.html#a9f845989d42942789cf19281b5bd7e09">numer</a>);</div>
-<div class="line"><span class="lineno">  339</span>  <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;is_unit(h-&gt;<a class="code hl_variable" href="../../d6/d62/structfrac__elem_ad25c31c4a3fda9879b5cf0ef73b49b0c.html#ad25c31c4a3fda9879b5cf0ef73b49b0c">denom</a>))</div>
-<div class="line"><span class="lineno">  340</span>    {</div>
-<div class="line"><span class="lineno">  341</span>      ring_elem hinv = <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;invert(h-&gt;<a class="code hl_variable" href="../../d6/d62/structfrac__elem_ad25c31c4a3fda9879b5cf0ef73b49b0c.html#ad25c31c4a3fda9879b5cf0ef73b49b0c">denom</a>);</div>
-<div class="line"><span class="lineno">  342</span>      g = <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;mult(hinv, h-&gt;<a class="code hl_variable" href="../../d6/d62/structfrac__elem_a9f845989d42942789cf19281b5bd7e09.html#a9f845989d42942789cf19281b5bd7e09">numer</a>);</div>
-<div class="line"><span class="lineno">  343</span>    }</div>
-<div class="line"><span class="lineno">  344</span>  <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  345</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  346</span> </div>
-<div class="line"><span class="lineno">  347</span>  <span class="keywordflow">if</span> (Rg == <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>)</div>
-<div class="line"><span class="lineno">  348</span>    {</div>
-<div class="line"><span class="lineno">  349</span>      <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a> = g;</div>
-<div class="line"><span class="lineno">  350</span>      <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  351</span>    }</div>
-<div class="line"><span class="lineno">  352</span>  <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;lift(Rg, g, <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>);</div>
-<div class="line"><span class="lineno">  353</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d79/frac_8cpp_source.html#l00355">355</a> of file <a class="el" href="../../df/d79/frac_8cpp_source.html">frac.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  358</span>{</div>
+<div class="line"><span class="lineno">  359</span>  <span class="comment">// f is an element of frac R = this.  We try to lift it to Rg.</span></div>
+<div class="line"><span class="lineno">  360</span>  <span class="comment">// Step 1: express f as an element g of R_.  Succeeds iff the denominator</span></div>
+<div class="line"><span class="lineno">  361</span>  <span class="comment">//   is a unit in R_ (e.g. a non-zero constant in frac(QQ[x,y,z])).</span></div>
+<div class="line"><span class="lineno">  362</span>  <span class="comment">// Step 2: if Rg == R_, return g; otherwise chain through R_-&gt;lift.</span></div>
+<div class="line"><span class="lineno">  363</span> </div>
+<div class="line"><span class="lineno">  364</span>  frac_elem *h = <a class="code hl_define" href="../../df/d79/frac_8cpp_a25308f7cfef156e37e408289d1f5ee6f.html#a25308f7cfef156e37e408289d1f5ee6f">FRAC_VAL</a>(f);</div>
+<div class="line"><span class="lineno">  365</span>  ring_elem g;</div>
+<div class="line"><span class="lineno">  366</span> </div>
+<div class="line"><span class="lineno">  367</span>  <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;is_equal(h-&gt;<a class="code hl_variable" href="../../d6/d62/structfrac__elem_ad25c31c4a3fda9879b5cf0ef73b49b0c.html#ad25c31c4a3fda9879b5cf0ef73b49b0c">denom</a>, <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;one()))</div>
+<div class="line"><span class="lineno">  368</span>    g = <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;copy(h-&gt;<a class="code hl_variable" href="../../d6/d62/structfrac__elem_a9f845989d42942789cf19281b5bd7e09.html#a9f845989d42942789cf19281b5bd7e09">numer</a>);</div>
+<div class="line"><span class="lineno">  369</span>  <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;is_unit(h-&gt;<a class="code hl_variable" href="../../d6/d62/structfrac__elem_ad25c31c4a3fda9879b5cf0ef73b49b0c.html#ad25c31c4a3fda9879b5cf0ef73b49b0c">denom</a>))</div>
+<div class="line"><span class="lineno">  370</span>    {</div>
+<div class="line"><span class="lineno">  371</span>      ring_elem hinv = <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;invert(h-&gt;<a class="code hl_variable" href="../../d6/d62/structfrac__elem_ad25c31c4a3fda9879b5cf0ef73b49b0c.html#ad25c31c4a3fda9879b5cf0ef73b49b0c">denom</a>);</div>
+<div class="line"><span class="lineno">  372</span>      g = <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;mult(hinv, h-&gt;<a class="code hl_variable" href="../../d6/d62/structfrac__elem_a9f845989d42942789cf19281b5bd7e09.html#a9f845989d42942789cf19281b5bd7e09">numer</a>);</div>
+<div class="line"><span class="lineno">  373</span>    }</div>
+<div class="line"><span class="lineno">  374</span>  <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  375</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  376</span> </div>
+<div class="line"><span class="lineno">  377</span>  <span class="keywordflow">if</span> (Rg == <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>)</div>
+<div class="line"><span class="lineno">  378</span>    {</div>
+<div class="line"><span class="lineno">  379</span>      <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a> = g;</div>
+<div class="line"><span class="lineno">  380</span>      <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  381</span>    }</div>
+<div class="line"><span class="lineno">  382</span>  <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">R_</a>-&gt;lift(Rg, g, <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>);</div>
+<div class="line"><span class="lineno">  383</span>}</div>
 <div class="ttc" id="aclass_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f_html_a8b5c2297018537f8497ed6ea72b4f49f"><div class="ttname"><a href="../../d6/d42/class_fraction_field_a8b5c2297018537f8497ed6ea72b4f49f.html#a8b5c2297018537f8497ed6ea72b4f49f">FractionField::R_</a></div><div class="ttdeci">const PolyRingFlat * R_</div><div class="ttdef"><b>Definition</b> <a href="../../d1/d22/frac_8hpp_source.html#l00017">frac.hpp:17</a></div></div>
 <div class="ttc" id="afrac_8cpp_a25308f7cfef156e37e408289d1f5ee6f_html_a25308f7cfef156e37e408289d1f5ee6f"><div class="ttname"><a href="../../df/d79/frac_8cpp_a25308f7cfef156e37e408289d1f5ee6f.html#a25308f7cfef156e37e408289d1f5ee6f">FRAC_VAL</a></div><div class="ttdeci">#define FRAC_VAL(f)</div><div class="ttdef"><b>Definition</b> <a href="../../df/d79/frac_8cpp_source.html#l00014">frac.cpp:14</a></div></div>
 <div class="ttc" id="am2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b_html_aeace12b3a5c753d4ece1a0e89acb729b"><div class="ttname"><a href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a></div><div class="ttdeci">VALGRIND_MAKE_MEM_DEFINED &amp; result(result)</div></div>

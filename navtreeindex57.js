@@ -1,5 +1,9 @@
 var NAVTREEINDEX57 =
 {
+"de/dcb/nc-res-computation_8hpp_source.html":[6,0,0,0,15,1],
+"de/dcc/util-polyring-creation_8hpp.html":[6,0,0,0,23,41],
+"de/dcc/util-polyring-creation_8hpp_a02552d796198f37d8ba1a54ed60a01f0.html#a02552d796198f37d8ba1a54ed60a01f0":[6,0,0,0,23,41,1],
+"de/dcc/util-polyring-creation_8hpp_a20648923d64065c87759109db702db92.html#a20648923d64065c87759109db702db92":[6,0,0,0,23,41,8],
 "de/dcc/util-polyring-creation_8hpp_a45a0a96d3ec0b0086be66a86120dd5a9.html#a45a0a96d3ec0b0086be66a86120dd5a9":[6,0,0,0,23,41,6],
 "de/dcc/util-polyring-creation_8hpp_a89ee474c389891299089d3c9e6785228.html#a89ee474c389891299089d3c9e6785228":[6,0,0,0,23,41,7],
 "de/dcc/util-polyring-creation_8hpp_aa0e251a1ff34f757ba32c4252f9a8528.html#aa0e251a1ff34f757ba32c4252f9a8528":[6,0,0,0,23,41,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX57 =
 "df/d34/_polynomial_list_8hpp.html":[6,0,0,0,7,16],
 "df/d34/_polynomial_list_8hpp_source.html":[6,0,0,0,7,16],
 "df/d36/ring-vecs_8cpp.html":[6,0,0,0,19,19],
-"df/d36/ring-vecs_8cpp_ae807ccf8c6b59e940896bb8b24e78ba3.html#ae807ccf8c6b59e940896bb8b24e78ba3":[6,0,0,0,19,19,0],
-"df/d36/ring-vecs_8cpp_source.html":[6,0,0,0,19,19],
-"df/d3b/monsort_8hpp.html":[6,0,0,0,11,16],
-"df/d3b/monsort_8hpp_a0656018abfc9fa2821827415f5d5ea57.html#a0656018abfc9fa2821827415f5d5ea57":[6,0,0,0,11,16,5],
-"df/d3b/monsort_8hpp_a418905a17a22ba6c0f5ef26b07b99325.html#a418905a17a22ba6c0f5ef26b07b99325":[6,0,0,0,11,16,4]
+"df/d36/ring-vecs_8cpp_ae807ccf8c6b59e940896bb8b24e78ba3.html#ae807ccf8c6b59e940896bb8b24e78ba3":[6,0,0,0,19,19,0]
 };

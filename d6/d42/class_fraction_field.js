@@ -55,6 +55,7 @@ var class_fraction_field =
     [ "remove", "d6/d42/class_fraction_field_af8a0aa1d947b44ed2651efb90c5b534e.html#af8a0aa1d947b44ed2651efb90c5b534e", null ],
     [ "set_non_unit_frac", "d6/d42/class_fraction_field_a6b31efd1b127a96642c6e3e8f97531f1.html#a6b31efd1b127a96642c6e3e8f97531f1", null ],
     [ "simplify", "d6/d42/class_fraction_field_a7e0bb0da2c18133c5026023be412c618.html#a7e0bb0da2c18133c5026023be412c618", null ],
+    [ "simplify_unit_denominator", "d6/d42/class_fraction_field_a9a548cb8b1fde60a73a297ad60b832a8.html#a9a548cb8b1fde60a73a297ad60b832a8", null ],
     [ "subtract", "d6/d42/class_fraction_field_a0e64be34a0395fed9449669b4b3745cd.html#a0e64be34a0395fed9449669b4b3745cd", null ],
     [ "support", "d6/d42/class_fraction_field_ae6d4dec99efffa8e4f69534edb01e1fd.html#ae6d4dec99efffa8e4f69534edb01e1fd", null ],
     [ "syzygy", "d6/d42/class_fraction_field_ae8b2b7f9cbe35c00355e2d717e622f6b.html#ae8b2b7f9cbe35c00355e2d717e622f6b", null ],

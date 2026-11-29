@@ -54,6 +54,7 @@ var class_local_ring =
     [ "remove", "d6/dfd/class_local_ring_aab3932c3ffc7b24cdb73c976446ff506.html#aab3932c3ffc7b24cdb73c976446ff506", null ],
     [ "set_non_unit_frac", "d6/dfd/class_local_ring_a08d06fc0e74ed2543905e79707a710dc.html#a08d06fc0e74ed2543905e79707a710dc", null ],
     [ "simplify", "d6/dfd/class_local_ring_aefe76348cf9fc08d7e22838521cbc700.html#aefe76348cf9fc08d7e22838521cbc700", null ],
+    [ "simplify_unit_denominator", "d6/dfd/class_local_ring_a58df7232c90e624a564c63bf960187b8.html#a58df7232c90e624a564c63bf960187b8", null ],
     [ "subtract", "d6/dfd/class_local_ring_ae27b9b443a29278b54b72cf04ee5bdbe.html#ae27b9b443a29278b54b72cf04ee5bdbe", null ],
     [ "support", "d6/dfd/class_local_ring_ac10d40e1a766460e73231518c67f9b8e.html#ac10d40e1a766460e73231518c67f9b8e", null ],
     [ "syzygy", "d6/dfd/class_local_ring_a7900fa5d88e7752d62e93d42e1645537.html#a7900fa5d88e7752d62e93d42e1645537", null ],

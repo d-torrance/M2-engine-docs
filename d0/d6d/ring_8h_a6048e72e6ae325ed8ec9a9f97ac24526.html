@@ -107,34 +107,34 @@ $(function(){initNavTree('d0/d6d/ring_8h_a6048e72e6ae325ed8ec9a9f97ac24526.html'
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html#l00536">536</a> of file <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html">ring.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  538</span>{</div>
-<div class="line"><span class="lineno">  539</span>  <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  540</span>    {</div>
-<div class="line"><span class="lineno">  541</span>      <span class="keyword">const</span> <a class="code hl_class" href="../../d2/dcb/class_tower.html">Tower</a> *R = R1-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_afc5332a0192792c7f5bcb93e50c2fdb6.html#afc5332a0192792c7f5bcb93e50c2fdb6">cast_to_Tower</a>();</div>
-<div class="line"><span class="lineno">  542</span>      <span class="keywordflow">if</span> (R == <span class="keyword">nullptr</span>)</div>
-<div class="line"><span class="lineno">  543</span>        {</div>
-<div class="line"><span class="lineno">  544</span>          <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;expected a tower coefficient ring&quot;</span>);</div>
-<div class="line"><span class="lineno">  545</span>          <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  546</span>        }</div>
-<div class="line"><span class="lineno">  547</span>      <a class="code hl_define" href="../../da/d94/newdelete_8hpp_a5eb7456054852de52b377090e128822e.html#a5eb7456054852de52b377090e128822e">VECTOR</a>(<a class="code hl_union" href="../../d5/d64/unionring__elem.html">ring_elem</a>) extensions;</div>
-<div class="line"><span class="lineno">  548</span>      <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; eqns-&gt;len; i++)</div>
-<div class="line"><span class="lineno">  549</span>        {</div>
-<div class="line"><span class="lineno">  550</span>          <span class="keyword">const</span> <a class="code hl_class" href="../../d6/de2/class_ring_element.html">RingElement</a> *f = eqns-&gt;array[i];</div>
-<div class="line"><span class="lineno">  551</span>          <span class="keywordflow">if</span> (f-&gt;<a class="code hl_function" href="../../d6/de2/class_ring_element_aeeacf97a0fec2e1e7ea86d9050a84d83.html#aeeacf97a0fec2e1e7ea86d9050a84d83">get_ring</a>() != R1)</div>
-<div class="line"><span class="lineno">  552</span>            {</div>
-<div class="line"><span class="lineno">  553</span>              <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;extension element has incorrect base ring&quot;</span>);</div>
-<div class="line"><span class="lineno">  554</span>              <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  555</span>            }</div>
-<div class="line"><span class="lineno">  556</span>          extensions.push_back(f-&gt;<a class="code hl_function" href="../../d6/de2/class_ring_element_a82fc5ddcc26a6f2efe867bff0088d54b.html#a82fc5ddcc26a6f2efe867bff0088d54b">get_value</a>());</div>
-<div class="line"><span class="lineno">  557</span>        }</div>
-<div class="line"><span class="lineno">  558</span>      <span class="keywordflow">return</span> <a class="code hl_function" href="../../d2/dcb/class_tower_aba02fa035335c12240f0371b3b6cbb62.html#aba02fa035335c12240f0371b3b6cbb62">Tower::create</a>(R, extensions);</div>
-<div class="line"><span class="lineno">  559</span>  } <span class="keywordflow">catch</span> (<span class="keyword">const</span> <a class="code hl_struct" href="../../da/dbb/structexc_1_1engine__error.html">exc::engine_error</a>&amp; e)</div>
+<p class="definition">Definition at line <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html#l00556">556</a> of file <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html">ring.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  558</span>{</div>
+<div class="line"><span class="lineno">  559</span>  <span class="keywordflow">try</span></div>
 <div class="line"><span class="lineno">  560</span>    {</div>
-<div class="line"><span class="lineno">  561</span>      <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(e.what());</div>
-<div class="line"><span class="lineno">  562</span>      <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  563</span>  }</div>
-<div class="line"><span class="lineno">  564</span>}</div>
+<div class="line"><span class="lineno">  561</span>      <span class="keyword">const</span> <a class="code hl_class" href="../../d2/dcb/class_tower.html">Tower</a> *R = R1-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_afc5332a0192792c7f5bcb93e50c2fdb6.html#afc5332a0192792c7f5bcb93e50c2fdb6">cast_to_Tower</a>();</div>
+<div class="line"><span class="lineno">  562</span>      <span class="keywordflow">if</span> (R == <span class="keyword">nullptr</span>)</div>
+<div class="line"><span class="lineno">  563</span>        {</div>
+<div class="line"><span class="lineno">  564</span>          <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;expected a tower coefficient ring&quot;</span>);</div>
+<div class="line"><span class="lineno">  565</span>          <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  566</span>        }</div>
+<div class="line"><span class="lineno">  567</span>      <a class="code hl_define" href="../../da/d94/newdelete_8hpp_a5eb7456054852de52b377090e128822e.html#a5eb7456054852de52b377090e128822e">VECTOR</a>(<a class="code hl_union" href="../../d5/d64/unionring__elem.html">ring_elem</a>) extensions;</div>
+<div class="line"><span class="lineno">  568</span>      <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; eqns-&gt;len; i++)</div>
+<div class="line"><span class="lineno">  569</span>        {</div>
+<div class="line"><span class="lineno">  570</span>          <span class="keyword">const</span> <a class="code hl_class" href="../../d6/de2/class_ring_element.html">RingElement</a> *f = eqns-&gt;array[i];</div>
+<div class="line"><span class="lineno">  571</span>          <span class="keywordflow">if</span> (f-&gt;<a class="code hl_function" href="../../d6/de2/class_ring_element_aeeacf97a0fec2e1e7ea86d9050a84d83.html#aeeacf97a0fec2e1e7ea86d9050a84d83">get_ring</a>() != R1)</div>
+<div class="line"><span class="lineno">  572</span>            {</div>
+<div class="line"><span class="lineno">  573</span>              <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;extension element has incorrect base ring&quot;</span>);</div>
+<div class="line"><span class="lineno">  574</span>              <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  575</span>            }</div>
+<div class="line"><span class="lineno">  576</span>          extensions.push_back(f-&gt;<a class="code hl_function" href="../../d6/de2/class_ring_element_a82fc5ddcc26a6f2efe867bff0088d54b.html#a82fc5ddcc26a6f2efe867bff0088d54b">get_value</a>());</div>
+<div class="line"><span class="lineno">  577</span>        }</div>
+<div class="line"><span class="lineno">  578</span>      <span class="keywordflow">return</span> <a class="code hl_function" href="../../d2/dcb/class_tower_aba02fa035335c12240f0371b3b6cbb62.html#aba02fa035335c12240f0371b3b6cbb62">Tower::create</a>(R, extensions);</div>
+<div class="line"><span class="lineno">  579</span>  } <span class="keywordflow">catch</span> (<span class="keyword">const</span> <a class="code hl_struct" href="../../da/dbb/structexc_1_1engine__error.html">exc::engine_error</a>&amp; e)</div>
+<div class="line"><span class="lineno">  580</span>    {</div>
+<div class="line"><span class="lineno">  581</span>      <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(e.what());</div>
+<div class="line"><span class="lineno">  582</span>      <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  583</span>  }</div>
+<div class="line"><span class="lineno">  584</span>}</div>
 <div class="ttc" id="aclass_ring_afc5332a0192792c7f5bcb93e50c2fdb6_html_afc5332a0192792c7f5bcb93e50c2fdb6"><div class="ttname"><a href="../../dd/dcf/class_ring_afc5332a0192792c7f5bcb93e50c2fdb6.html#afc5332a0192792c7f5bcb93e50c2fdb6">Ring::cast_to_Tower</a></div><div class="ttdeci">virtual const Tower * cast_to_Tower() const</div><div class="ttdef"><b>Definition</b> <a href="../../db/d10/ring_8hpp_source.html#l00205">ring.hpp:205</a></div></div>
 <div class="ttc" id="aclass_ring_element_a82fc5ddcc26a6f2efe867bff0088d54b_html_a82fc5ddcc26a6f2efe867bff0088d54b"><div class="ttname"><a href="../../d6/de2/class_ring_element_a82fc5ddcc26a6f2efe867bff0088d54b.html#a82fc5ddcc26a6f2efe867bff0088d54b">RingElement::get_value</a></div><div class="ttdeci">ring_elem get_value() const</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d2e/ring-element_8hpp_source.html#l00023">ring-element.hpp:23</a></div></div>
 <div class="ttc" id="aclass_ring_element_aeeacf97a0fec2e1e7ea86d9050a84d83_html_aeeacf97a0fec2e1e7ea86d9050a84d83"><div class="ttname"><a href="../../d6/de2/class_ring_element_aeeacf97a0fec2e1e7ea86d9050a84d83.html#aeeacf97a0fec2e1e7ea86d9050a84d83">RingElement::get_ring</a></div><div class="ttdeci">const Ring * get_ring() const</div><div class="ttdef"><b>Definition</b> <a href="../../dd/d2e/ring-element_8hpp_source.html#l00025">ring-element.hpp:25</a></div></div>

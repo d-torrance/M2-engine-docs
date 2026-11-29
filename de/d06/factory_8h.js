@@ -1,5 +1,6 @@
 var factory_8h =
 [
+    [ "factoryGoodRing", "de/d06/factory_8h_aff0ed98846affc9f09c9faa06f3ab010.html#aff0ed98846affc9f09c9faa06f3ab010", null ],
     [ "rawCharSeries", "de/d06/factory_8h_a277eb27756a88af857772363f77b3e19.html#a277eb27756a88af857772363f77b3e19", null ],
     [ "rawExtendedGCDRingElement", "de/d06/factory_8h_a169ce4c376b30270249b4551fdfb05f8.html#a169ce4c376b30270249b4551fdfb05f8", null ],
     [ "rawFactor", "de/d06/factory_8h_ae451a27e264d7a8f5a803e60d9ba0beb.html#ae451a27e264d7a8f5a803e60d9ba0beb", null ],

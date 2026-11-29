@@ -11,7 +11,7 @@ var factory_8cpp =
       [ "modeGF", "d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681ea14550dc203aa3cf086802608009b0a37", null ],
       [ "modeUnknown", "d2/dc2/factory_8cpp_a649497fca3f9878c78da338fb004681e.html#a649497fca3f9878c78da338fb004681ea29792ec17d11e6371f57969c7682f790", null ]
     ] ],
-    [ "coeffMode", "d2/dc2/factory_8cpp_ab8b884b9e8ccfdea96c57202aea92bbd.html#ab8b884b9e8ccfdea96c57202aea92bbd", null ],
+    [ "coeffMode", "d2/dc2/factory_8cpp_ac158b8e818832e78473530a06c5036de.html#ac158b8e818832e78473530a06c5036de", null ],
     [ "convertGFToFactory", "d2/dc2/factory_8cpp_a322e6c9ddb71372a9c01becb0af2a687.html#a322e6c9ddb71372a9c01becb0af2a687", null ],
     [ "convertGFToFactory", "d2/dc2/factory_8cpp_ace8b18d078cbc5d36738637bf0079512.html#ace8b18d078cbc5d36738637bf0079512", null ],
     [ "convertToCFList", "d2/dc2/factory_8cpp_a89e5ab8480eb0440fbef0ed42e501395.html#a89e5ab8480eb0440fbef0ed42e501395", null ],
@@ -19,7 +19,7 @@ var factory_8cpp =
     [ "convertToFactory", "d2/dc2/factory_8cpp_ac11eb4d2067afe35c90c95a7ea143d20.html#ac11eb4d2067afe35c90c95a7ea143d20", null ],
     [ "convertToM2", "d2/dc2/factory_8cpp_a67c68531e56fcabd05f4724d2e4251e7.html#a67c68531e56fcabd05f4724d2e4251e7", null ],
     [ "displayCF", "d2/dc2/factory_8cpp_ae61da91b554455fb209a1c032d0c7cee.html#ae61da91b554455fb209a1c032d0c7cee", null ],
-    [ "factoryGoodRing", "d2/dc2/factory_8cpp_af5df7692900ec0c9d27739d04f70055d.html#af5df7692900ec0c9d27739d04f70055d", null ],
+    [ "factoryGoodRing", "d2/dc2/factory_8cpp_aff0ed98846affc9f09c9faa06f3ab010.html#aff0ed98846affc9f09c9faa06f3ab010", null ],
     [ "getGFRepresentation", "d2/dc2/factory_8cpp_a6120b9a877f6523d34872602a34017eb.html#a6120b9a877f6523d34872602a34017eb", null ],
     [ "init_seeds", "d2/dc2/factory_8cpp_af2980ac2687b8e05a9638733d4730d78.html#af2980ac2687b8e05a9638733d4730d78", null ],
     [ "rawCharSeries", "d2/dc2/factory_8cpp_a277eb27756a88af857772363f77b3e19.html#a277eb27756a88af857772363f77b3e19", null ],

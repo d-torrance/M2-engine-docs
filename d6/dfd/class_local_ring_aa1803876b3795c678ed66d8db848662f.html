@@ -111,15 +111,15 @@ $(function(){initNavTree('d6/dfd/class_local_ring_aa1803876b3795c678ed66d8db8486
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d80/localring_8cpp_source.html#l00063">63</a> of file <a class="el" href="../../d1/d80/localring_8cpp_source.html">localring.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   64</span>{</div>
-<div class="line"><span class="lineno">   65</span>  MatrixConstructor mat(<a class="code hl_variable" href="../../d6/dfd/class_local_ring_a98d6d9e142963cf460dee2ae943d6c99.html#a98d6d9e142963cf460dee2ae943d6c99">mRing</a>-&gt;make_FreeModule(1), 1);</div>
-<div class="line"><span class="lineno">   66</span>  mat.set_entry(0, 0, f);</div>
-<div class="line"><span class="lineno">   67</span>  <a class="code hl_define" href="../../d2/dc2/factory_8cpp_a9570374e3dbc873595100dae1e584459.html#a9570374e3dbc873595100dae1e584459">Matrix</a> *M = mat.to_matrix();</div>
-<div class="line"><span class="lineno">   68</span>  <span class="keywordtype">bool</span> res = (<a class="code hl_variable" href="../../d6/dfd/class_local_ring_a50e1dbaec759682b1d2ef3dafcee9dea.html#a50e1dbaec759682b1d2ef3dafcee9dea">mPrime</a>-&gt;contains(M) == -1);</div>
-<div class="line"><span class="lineno">   69</span>  <span class="keyword">delete</span> M;</div>
-<div class="line"><span class="lineno">   70</span>  <span class="keywordflow">return</span> res;</div>
-<div class="line"><span class="lineno">   71</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/d80/localring_8cpp_source.html#l00081">81</a> of file <a class="el" href="../../d1/d80/localring_8cpp_source.html">localring.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   82</span>{</div>
+<div class="line"><span class="lineno">   83</span>  MatrixConstructor mat(<a class="code hl_variable" href="../../d6/dfd/class_local_ring_a98d6d9e142963cf460dee2ae943d6c99.html#a98d6d9e142963cf460dee2ae943d6c99">mRing</a>-&gt;make_FreeModule(1), 1);</div>
+<div class="line"><span class="lineno">   84</span>  mat.set_entry(0, 0, f);</div>
+<div class="line"><span class="lineno">   85</span>  <a class="code hl_define" href="../../d2/dc2/factory_8cpp_a9570374e3dbc873595100dae1e584459.html#a9570374e3dbc873595100dae1e584459">Matrix</a> *M = mat.to_matrix();</div>
+<div class="line"><span class="lineno">   86</span>  <span class="keywordtype">bool</span> res = (<a class="code hl_variable" href="../../d6/dfd/class_local_ring_a50e1dbaec759682b1d2ef3dafcee9dea.html#a50e1dbaec759682b1d2ef3dafcee9dea">mPrime</a>-&gt;contains(M) == -1);</div>
+<div class="line"><span class="lineno">   87</span>  <span class="keyword">delete</span> M;</div>
+<div class="line"><span class="lineno">   88</span>  <span class="keywordflow">return</span> res;</div>
+<div class="line"><span class="lineno">   89</span>}</div>
 <div class="ttc" id="aclass_local_ring_a50e1dbaec759682b1d2ef3dafcee9dea_html_a50e1dbaec759682b1d2ef3dafcee9dea"><div class="ttname"><a href="../../d6/dfd/class_local_ring_a50e1dbaec759682b1d2ef3dafcee9dea.html#a50e1dbaec759682b1d2ef3dafcee9dea">LocalRing::mPrime</a></div><div class="ttdeci">GBComputation * mPrime</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dae/localring_8hpp_source.html#l00022">localring.hpp:22</a></div></div>
 <div class="ttc" id="aclass_local_ring_a98d6d9e142963cf460dee2ae943d6c99_html_a98d6d9e142963cf460dee2ae943d6c99"><div class="ttname"><a href="../../d6/dfd/class_local_ring_a98d6d9e142963cf460dee2ae943d6c99.html#a98d6d9e142963cf460dee2ae943d6c99">LocalRing::mRing</a></div><div class="ttdeci">const PolyRing * mRing</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dae/localring_8hpp_source.html#l00021">localring.hpp:21</a></div></div>
 <div class="ttc" id="afactory_8cpp_a9570374e3dbc873595100dae1e584459_html_a9570374e3dbc873595100dae1e584459"><div class="ttname"><a href="../../d2/dc2/factory_8cpp_a9570374e3dbc873595100dae1e584459.html#a9570374e3dbc873595100dae1e584459">Matrix</a></div><div class="ttdeci">#define Matrix</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dc2/factory_8cpp_source.html#l00014">factory.cpp:14</a></div></div>

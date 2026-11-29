@@ -1,5 +1,6 @@
 var NAVTREEINDEX25 =
 {
+"d6/dcb/namespacesafe_a7667b4bf299ea5a3520d1519279b1922.html#a7667b4bf299ea5a3520d1519279b1922":[4,0,8,24],
 "d6/dcb/namespacesafe_a773dca3b373704ef9f35fa293acf31a6.html#a773dca3b373704ef9f35fa293acf31a6":[4,0,8,34],
 "d6/dcb/namespacesafe_a85cfb891b73304033a48eb3549e3bc01.html#a85cfb891b73304033a48eb3549e3bc01":[4,0,8,18],
 "d6/dcb/namespacesafe_a85ee3289833734b3062569f03fe090a6.html#a85ee3289833734b3062569f03fe090a6":[4,0,8,31],
@@ -248,6 +249,5 @@ var NAVTREEINDEX25 =
 "d6/de7/class_d_mat_3_01_m2_1_1_a_ring_q_q_flint_01_4_ae2c1c01e5b10f46f96a28e6e475ba2ec.html#ae2c1c01e5b10f46f96a28e6e475ba2ec":[5,0,50,11],
 "d6/de7/class_d_mat_3_01_m2_1_1_a_ring_q_q_flint_01_4_aec2638ba042ad3b88010cedff5ac4e30.html#aec2638ba042ad3b88010cedff5ac4e30":[5,0,50,1],
 "d6/dea/class_computation.html":[5,0,41],
-"d6/dea/class_computation_a16a66d725f6681f25a4b36670818633b.html#a16a66d725f6681f25a4b36670818633b":[5,0,41,12],
-"d6/dea/class_computation_a19ec1bd9578a00958d0a042793471775.html#a19ec1bd9578a00958d0a042793471775":[5,0,41,6]
+"d6/dea/class_computation_a16a66d725f6681f25a4b36670818633b.html#a16a66d725f6681f25a4b36670818633b":[5,0,41,12]
 };

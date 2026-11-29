@@ -107,34 +107,34 @@ $(function(){initNavTree('d6/da2/interface_2ring_8cpp_a8428568c966c8860853c25c23
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html#l00359">359</a> of file <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html">ring.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  360</span>{</div>
-<div class="line"><span class="lineno">  361</span>  <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  362</span>    {</div>
-<div class="line"><span class="lineno">  363</span>      <span class="keyword">const</span> <a class="code hl_class" href="../../d3/dfc/class_poly_ring.html">PolyRing</a> *PR = R-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_a5865f77be73c587eb610137880c3ad83.html#a5865f77be73c587eb610137880c3ad83">cast_to_PolyRing</a>(); <span class="comment">// FIXME should this get a PolyRing or Ring?</span></div>
-<div class="line"><span class="lineno">  364</span>      <a class="code hl_class" href="../../de/ded/class_g_b_computation.html">GBComputation</a> *P = C-&gt;<a class="code hl_function" href="../../d6/dea/class_computation_a4d7c8c55b077b6fd526373d6a5b00681.html#a4d7c8c55b077b6fd526373d6a5b00681">cast_to_GBComputation</a>();</div>
-<div class="line"><span class="lineno">  365</span>      <span class="keywordflow">if</span> (PR == <span class="keyword">nullptr</span>)</div>
-<div class="line"><span class="lineno">  366</span>        {</div>
-<div class="line"><span class="lineno">  367</span>          <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;expected a polynomial ring&quot;</span>);</div>
-<div class="line"><span class="lineno">  368</span>          <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  369</span>        }</div>
-<div class="line"><span class="lineno">  370</span>      <span class="keywordflow">if</span> (P == <span class="keyword">nullptr</span>)</div>
-<div class="line"><span class="lineno">  371</span>        {</div>
-<div class="line"><span class="lineno">  372</span>          <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;expected a Grobner basis computation&quot;</span>);</div>
-<div class="line"><span class="lineno">  373</span>          <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  374</span>        }</div>
-<div class="line"><span class="lineno">  375</span>      <span class="keywordflow">if</span> (P-&gt;<a class="code hl_function" href="../../de/ded/class_g_b_computation_ac973a5d8f2c85d61ab462b76ae644548.html#ac973a5d8f2c85d61ab462b76ae644548">get_ring</a>() != PR)</div>
-<div class="line"><span class="lineno">  376</span>        {</div>
-<div class="line"><span class="lineno">  377</span>          <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;expected matrix to be over the same ring&quot;</span>);</div>
-<div class="line"><span class="lineno">  378</span>          <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  379</span>        }</div>
-<div class="line"><span class="lineno">  380</span>      <span class="keywordflow">return</span> <a class="code hl_function" href="../../d6/dfd/class_local_ring_accde29a0209b4fd9ceab16fd66e56233.html#accde29a0209b4fd9ceab16fd66e56233">LocalRing::create</a>(PR, P);</div>
-<div class="line"><span class="lineno">  381</span>  } <span class="keywordflow">catch</span> (<span class="keyword">const</span> <a class="code hl_struct" href="../../da/dbb/structexc_1_1engine__error.html">exc::engine_error</a>&amp; e)</div>
+<p class="definition">Definition at line <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html#l00379">379</a> of file <a class="el" href="../../d6/da2/interface_2ring_8cpp_source.html">ring.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  380</span>{</div>
+<div class="line"><span class="lineno">  381</span>  <span class="keywordflow">try</span></div>
 <div class="line"><span class="lineno">  382</span>    {</div>
-<div class="line"><span class="lineno">  383</span>      <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(e.what());</div>
-<div class="line"><span class="lineno">  384</span>      <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  385</span>  }</div>
-<div class="line"><span class="lineno">  386</span>}</div>
+<div class="line"><span class="lineno">  383</span>      <span class="keyword">const</span> <a class="code hl_class" href="../../d3/dfc/class_poly_ring.html">PolyRing</a> *PR = R-&gt;<a class="code hl_function" href="../../dd/dcf/class_ring_a5865f77be73c587eb610137880c3ad83.html#a5865f77be73c587eb610137880c3ad83">cast_to_PolyRing</a>(); <span class="comment">// FIXME should this get a PolyRing or Ring?</span></div>
+<div class="line"><span class="lineno">  384</span>      <a class="code hl_class" href="../../de/ded/class_g_b_computation.html">GBComputation</a> *P = C-&gt;<a class="code hl_function" href="../../d6/dea/class_computation_a4d7c8c55b077b6fd526373d6a5b00681.html#a4d7c8c55b077b6fd526373d6a5b00681">cast_to_GBComputation</a>();</div>
+<div class="line"><span class="lineno">  385</span>      <span class="keywordflow">if</span> (PR == <span class="keyword">nullptr</span>)</div>
+<div class="line"><span class="lineno">  386</span>        {</div>
+<div class="line"><span class="lineno">  387</span>          <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;expected a polynomial ring&quot;</span>);</div>
+<div class="line"><span class="lineno">  388</span>          <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  389</span>        }</div>
+<div class="line"><span class="lineno">  390</span>      <span class="keywordflow">if</span> (P == <span class="keyword">nullptr</span>)</div>
+<div class="line"><span class="lineno">  391</span>        {</div>
+<div class="line"><span class="lineno">  392</span>          <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;expected a Grobner basis computation&quot;</span>);</div>
+<div class="line"><span class="lineno">  393</span>          <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  394</span>        }</div>
+<div class="line"><span class="lineno">  395</span>      <span class="keywordflow">if</span> (P-&gt;<a class="code hl_function" href="../../de/ded/class_g_b_computation_ac973a5d8f2c85d61ab462b76ae644548.html#ac973a5d8f2c85d61ab462b76ae644548">get_ring</a>() != PR)</div>
+<div class="line"><span class="lineno">  396</span>        {</div>
+<div class="line"><span class="lineno">  397</span>          <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(<span class="stringliteral">&quot;expected matrix to be over the same ring&quot;</span>);</div>
+<div class="line"><span class="lineno">  398</span>          <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  399</span>        }</div>
+<div class="line"><span class="lineno">  400</span>      <span class="keywordflow">return</span> <a class="code hl_function" href="../../d6/dfd/class_local_ring_accde29a0209b4fd9ceab16fd66e56233.html#accde29a0209b4fd9ceab16fd66e56233">LocalRing::create</a>(PR, P);</div>
+<div class="line"><span class="lineno">  401</span>  } <span class="keywordflow">catch</span> (<span class="keyword">const</span> <a class="code hl_struct" href="../../da/dbb/structexc_1_1engine__error.html">exc::engine_error</a>&amp; e)</div>
+<div class="line"><span class="lineno">  402</span>    {</div>
+<div class="line"><span class="lineno">  403</span>      <a class="code hl_variable" href="../../d4/dcc/m2-mem_8cpp_ac9bcbe19995a8140cd4ec61773cd6e67.html#ac9bcbe19995a8140cd4ec61773cd6e67">ERROR</a>(e.what());</div>
+<div class="line"><span class="lineno">  404</span>      <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  405</span>  }</div>
+<div class="line"><span class="lineno">  406</span>}</div>
 <div class="ttc" id="aclass_computation_a4d7c8c55b077b6fd526373d6a5b00681_html_a4d7c8c55b077b6fd526373d6a5b00681"><div class="ttname"><a href="../../d6/dea/class_computation_a4d7c8c55b077b6fd526373d6a5b00681.html#a4d7c8c55b077b6fd526373d6a5b00681">Computation::cast_to_GBComputation</a></div><div class="ttdeci">virtual GBComputation * cast_to_GBComputation()</div><div class="ttdef"><b>Definition</b> <a href="../../dd/dc9/comp_8hpp_source.html#l00060">comp.hpp:60</a></div></div>
 <div class="ttc" id="aclass_g_b_computation_ac973a5d8f2c85d61ab462b76ae644548_html_ac973a5d8f2c85d61ab462b76ae644548"><div class="ttname"><a href="../../de/ded/class_g_b_computation_ac973a5d8f2c85d61ab462b76ae644548.html#ac973a5d8f2c85d61ab462b76ae644548">GBComputation::get_ring</a></div><div class="ttdeci">virtual const Ring * get_ring() const =0</div></div>
 <div class="ttc" id="aclass_g_b_computation_html"><div class="ttname"><a href="../../de/ded/class_g_b_computation.html">GBComputation</a></div><div class="ttdoc">base class for Groebner basis computations.</div><div class="ttdef"><b>Definition</b> <a href="../../d7/ddf/comp-gb_8hpp_source.html#l00027">comp-gb.hpp:30</a></div></div>

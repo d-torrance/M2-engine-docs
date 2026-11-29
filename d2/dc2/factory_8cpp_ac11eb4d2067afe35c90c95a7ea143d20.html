@@ -111,38 +111,38 @@ $(function(){initNavTree('d2/dc2/factory_8cpp_ac11eb4d2067afe35c90c95a7ea143d20.
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d2/dc2/factory_8cpp_source.html#l00312">312</a> of file <a class="el" href="../../d2/dc2/factory_8cpp_source.html">factory.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  313</span>{</div>
-<div class="line"><span class="lineno">  314</span>  <span class="keyword">struct </span><a class="code hl_struct" href="../../db/d86/structenter__factory.html">enter_factory</a> foo;</div>
-<div class="line"><span class="lineno">  315</span>  <span class="keywordtype">int</span> size = p-&gt;_mp_size;</div>
-<div class="line"><span class="lineno">  316</span>  <span class="keywordtype">int</span> sign = size &lt; 0 ? -1 : 1;</div>
-<div class="line"><span class="lineno">  317</span>  <span class="keywordflow">if</span> (size &lt; 0) size = -size;</div>
-<div class="line"><span class="lineno">  318</span>  <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d2/dc2/factory_8cpp_a865d7112a2f9ad2435167669f680f535.html#a865d7112a2f9ad2435167669f680f535">base_set</a>)</div>
-<div class="line"><span class="lineno">  319</span>    {</div>
-<div class="line"><span class="lineno">  320</span>      <a class="code hl_variable" href="../../d2/dc2/factory_8cpp_a865d7112a2f9ad2435167669f680f535.html#a865d7112a2f9ad2435167669f680f535">base_set</a> = 1;</div>
-<div class="line"><span class="lineno">  321</span>      <a class="code hl_variable" href="../../d2/dc2/factory_8cpp_a4f4813fca034f6aee039295c5e1f4d48.html#a4f4813fca034f6aee039295c5e1f4d48">base</a> = 1;</div>
-<div class="line"><span class="lineno">  322</span>      <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; mp_bits_per_limb; i++) <a class="code hl_variable" href="../../d2/dc2/factory_8cpp_a4f4813fca034f6aee039295c5e1f4d48.html#a4f4813fca034f6aee039295c5e1f4d48">base</a> *= 2;</div>
-<div class="line"><span class="lineno">  323</span>    }</div>
-<div class="line"><span class="lineno">  324</span>  CanonicalForm m = 0;</div>
-<div class="line"><span class="lineno">  325</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = size - 1; i &gt;= 0; i--)</div>
-<div class="line"><span class="lineno">  326</span>    {</div>
-<div class="line"><span class="lineno">  327</span>      mp_limb_t digit = p-&gt;_mp_d[i];</div>
-<div class="line"><span class="lineno">  328</span>      <span class="keywordflow">for</span> (<span class="keywordtype">int</span> j = mp_bits_per_limb; j &gt; 0;)</div>
-<div class="line"><span class="lineno">  329</span>        {</div>
-<div class="line"><span class="lineno">  330</span>          <span class="keywordtype">int</span> k = j - 16;</div>
-<div class="line"><span class="lineno">  331</span>          <span class="keywordflow">if</span> (k &lt; 0) k = 0;</div>
-<div class="line"><span class="lineno">  332</span>          <span class="keywordtype">int</span> n = j - k;</div>
-<div class="line"><span class="lineno">  333</span>          <span class="keywordtype">int</span> subbase = 1 &lt;&lt; n;</div>
-<div class="line"><span class="lineno">  334</span>          m = subbase * m + (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(digit &gt;&gt; k) &amp; (subbase - 1));</div>
-<div class="line"><span class="lineno">  335</span>          j = k;</div>
-<div class="line"><span class="lineno">  336</span>        }</div>
-<div class="line"><span class="lineno">  337</span>    }</div>
-<div class="line"><span class="lineno">  338</span>  m = m * sign;</div>
-<div class="line"><span class="lineno">  339</span>  <span class="keywordflow">return</span> m;</div>
-<div class="line"><span class="lineno">  340</span>}</div>
-<div class="ttc" id="afactory_8cpp_a4f4813fca034f6aee039295c5e1f4d48_html_a4f4813fca034f6aee039295c5e1f4d48"><div class="ttname"><a href="../../d2/dc2/factory_8cpp_a4f4813fca034f6aee039295c5e1f4d48.html#a4f4813fca034f6aee039295c5e1f4d48">base</a></div><div class="ttdeci">static CanonicalForm base</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dc2/factory_8cpp_source.html#l00289">factory.cpp:289</a></div></div>
-<div class="ttc" id="afactory_8cpp_a865d7112a2f9ad2435167669f680f535_html_a865d7112a2f9ad2435167669f680f535"><div class="ttname"><a href="../../d2/dc2/factory_8cpp_a865d7112a2f9ad2435167669f680f535.html#a865d7112a2f9ad2435167669f680f535">base_set</a></div><div class="ttdeci">static int base_set</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dc2/factory_8cpp_source.html#l00288">factory.cpp:288</a></div></div>
-<div class="ttc" id="astructenter__factory_html"><div class="ttname"><a href="../../db/d86/structenter__factory.html">enter_factory</a></div><div class="ttdef"><b>Definition</b> <a href="../../d2/dc2/factory_8cpp_source.html#l00083">factory.cpp:84</a></div></div>
+<p class="definition">Definition at line <a class="el" href="../../d2/dc2/factory_8cpp_source.html#l00314">314</a> of file <a class="el" href="../../d2/dc2/factory_8cpp_source.html">factory.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  315</span>{</div>
+<div class="line"><span class="lineno">  316</span>  <span class="keyword">struct </span><a class="code hl_struct" href="../../db/d86/structenter__factory.html">enter_factory</a> foo;</div>
+<div class="line"><span class="lineno">  317</span>  <span class="keywordtype">int</span> size = p-&gt;_mp_size;</div>
+<div class="line"><span class="lineno">  318</span>  <span class="keywordtype">int</span> sign = size &lt; 0 ? -1 : 1;</div>
+<div class="line"><span class="lineno">  319</span>  <span class="keywordflow">if</span> (size &lt; 0) size = -size;</div>
+<div class="line"><span class="lineno">  320</span>  <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d2/dc2/factory_8cpp_a865d7112a2f9ad2435167669f680f535.html#a865d7112a2f9ad2435167669f680f535">base_set</a>)</div>
+<div class="line"><span class="lineno">  321</span>    {</div>
+<div class="line"><span class="lineno">  322</span>      <a class="code hl_variable" href="../../d2/dc2/factory_8cpp_a865d7112a2f9ad2435167669f680f535.html#a865d7112a2f9ad2435167669f680f535">base_set</a> = 1;</div>
+<div class="line"><span class="lineno">  323</span>      <a class="code hl_variable" href="../../d2/dc2/factory_8cpp_a4f4813fca034f6aee039295c5e1f4d48.html#a4f4813fca034f6aee039295c5e1f4d48">base</a> = 1;</div>
+<div class="line"><span class="lineno">  324</span>      <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; mp_bits_per_limb; i++) <a class="code hl_variable" href="../../d2/dc2/factory_8cpp_a4f4813fca034f6aee039295c5e1f4d48.html#a4f4813fca034f6aee039295c5e1f4d48">base</a> *= 2;</div>
+<div class="line"><span class="lineno">  325</span>    }</div>
+<div class="line"><span class="lineno">  326</span>  CanonicalForm m = 0;</div>
+<div class="line"><span class="lineno">  327</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = size - 1; i &gt;= 0; i--)</div>
+<div class="line"><span class="lineno">  328</span>    {</div>
+<div class="line"><span class="lineno">  329</span>      mp_limb_t digit = p-&gt;_mp_d[i];</div>
+<div class="line"><span class="lineno">  330</span>      <span class="keywordflow">for</span> (<span class="keywordtype">int</span> j = mp_bits_per_limb; j &gt; 0;)</div>
+<div class="line"><span class="lineno">  331</span>        {</div>
+<div class="line"><span class="lineno">  332</span>          <span class="keywordtype">int</span> k = j - 16;</div>
+<div class="line"><span class="lineno">  333</span>          <span class="keywordflow">if</span> (k &lt; 0) k = 0;</div>
+<div class="line"><span class="lineno">  334</span>          <span class="keywordtype">int</span> n = j - k;</div>
+<div class="line"><span class="lineno">  335</span>          <span class="keywordtype">int</span> subbase = 1 &lt;&lt; n;</div>
+<div class="line"><span class="lineno">  336</span>          m = subbase * m + (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(digit &gt;&gt; k) &amp; (subbase - 1));</div>
+<div class="line"><span class="lineno">  337</span>          j = k;</div>
+<div class="line"><span class="lineno">  338</span>        }</div>
+<div class="line"><span class="lineno">  339</span>    }</div>
+<div class="line"><span class="lineno">  340</span>  m = m * sign;</div>
+<div class="line"><span class="lineno">  341</span>  <span class="keywordflow">return</span> m;</div>
+<div class="line"><span class="lineno">  342</span>}</div>
+<div class="ttc" id="afactory_8cpp_a4f4813fca034f6aee039295c5e1f4d48_html_a4f4813fca034f6aee039295c5e1f4d48"><div class="ttname"><a href="../../d2/dc2/factory_8cpp_a4f4813fca034f6aee039295c5e1f4d48.html#a4f4813fca034f6aee039295c5e1f4d48">base</a></div><div class="ttdeci">static CanonicalForm base</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dc2/factory_8cpp_source.html#l00291">factory.cpp:291</a></div></div>
+<div class="ttc" id="afactory_8cpp_a865d7112a2f9ad2435167669f680f535_html_a865d7112a2f9ad2435167669f680f535"><div class="ttname"><a href="../../d2/dc2/factory_8cpp_a865d7112a2f9ad2435167669f680f535.html#a865d7112a2f9ad2435167669f680f535">base_set</a></div><div class="ttdeci">static int base_set</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dc2/factory_8cpp_source.html#l00290">factory.cpp:290</a></div></div>
+<div class="ttc" id="astructenter__factory_html"><div class="ttname"><a href="../../db/d86/structenter__factory.html">enter_factory</a></div><div class="ttdef"><b>Definition</b> <a href="../../d2/dc2/factory_8cpp_source.html#l00085">factory.cpp:86</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../d2/dc2/factory_8cpp_a4f4813fca034f6aee039295c5e1f4d48.html#a4f4813fca034f6aee039295c5e1f4d48">base</a>, and <a class="el" href="../../d2/dc2/factory_8cpp_a865d7112a2f9ad2435167669f680f535.html#a865d7112a2f9ad2435167669f680f535">base_set</a>.</p>
 
