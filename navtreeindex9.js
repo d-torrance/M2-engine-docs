@@ -1,5 +1,8 @@
 var NAVTREEINDEX9 =
 {
+"d1/df6/class_vector_arithmetic_af10dea27e715b69b5b5ea3d3f31f5197.html#af10dea27e715b69b5b5ea3d3f31f5197":[5,0,370,34],
+"d1/df6/class_vector_arithmetic_af7ef7dff628cd55e4adaaa2fc70317ed.html#af7ef7dff628cd55e4adaaa2fc70317ed":[5,0,370,25],
+"d1/df6/monomial-ordering_8cpp.html":[6,0,0,0,9,26],
 "d1/df6/monomial-ordering_8cpp_a0b0166086490e9be3935cc6899afa2e5.html#a0b0166086490e9be3935cc6899afa2e5":[6,0,0,0,9,26,3],
 "d1/df6/monomial-ordering_8cpp_a1de9a0bd255e883cc85f1acff0d93740.html#a1de9a0bd255e883cc85f1acff0d93740":[6,0,0,0,9,26,15],
 "d1/df6/monomial-ordering_8cpp_a1f76ea98f8364fd8e383e32232a2f205.html#a1f76ea98f8364fd8e383e32232a2f205":[6,0,0,0,9,26,17],
@@ -246,8 +249,5 @@ var NAVTREEINDEX9 =
 "d2/d40/classnewf4_1_1_s_pair_set.html":[5,0,4,16],
 "d2/d40/classnewf4_1_1_s_pair_set_a02edca5b0440f8dc3fef80df7dc8b9d1.html#a02edca5b0440f8dc3fef80df7dc8b9d1":[4,0,7,16,4],
 "d2/d40/classnewf4_1_1_s_pair_set_a02edca5b0440f8dc3fef80df7dc8b9d1.html#a02edca5b0440f8dc3fef80df7dc8b9d1":[5,0,4,16,4],
-"d2/d40/classnewf4_1_1_s_pair_set_a47eda4144e694bfa9e24f1c9231413ee.html#a47eda4144e694bfa9e24f1c9231413ee":[4,0,7,16,2],
-"d2/d40/classnewf4_1_1_s_pair_set_a47eda4144e694bfa9e24f1c9231413ee.html#a47eda4144e694bfa9e24f1c9231413ee":[5,0,4,16,2],
-"d2/d40/classnewf4_1_1_s_pair_set_a53902c42656c021d845d39dc77d13bf1.html#a53902c42656c021d845d39dc77d13bf1":[4,0,7,16,1],
-"d2/d40/classnewf4_1_1_s_pair_set_a53902c42656c021d845d39dc77d13bf1.html#a53902c42656c021d845d39dc77d13bf1":[5,0,4,16,1]
+"d2/d40/classnewf4_1_1_s_pair_set_a47eda4144e694bfa9e24f1c9231413ee.html#a47eda4144e694bfa9e24f1c9231413ee":[4,0,7,16,2]
 };

@@ -120,63 +120,63 @@ $(function(){initNavTree('d6/de1/class_m2_1_1_a_ring_c_c_c_aa675267f3b066222d5d4
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d9c/aring-_c_c_c_8hpp_source.html#l00340">340</a> of file <a class="el" href="../../d5/d9c/aring-_c_c_c_8hpp_source.html">aring-CCC.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  343</span>  {</div>
-<div class="line"><span class="lineno">  344</span>    mpfr_t p, denom;</div>
-<div class="line"><span class="lineno">  345</span>    mpfr_init2(p, <a class="code hl_function" href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_a6ca36f68691d04e4535212cbb3a963cf.html#a6ca36f68691d04e4535212cbb3a963cf">get_precision</a>());</div>
-<div class="line"><span class="lineno">  346</span>    mpfr_init2(denom, <a class="code hl_function" href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_a6ca36f68691d04e4535212cbb3a963cf.html#a6ca36f68691d04e4535212cbb3a963cf">get_precision</a>());</div>
-<div class="line"><span class="lineno">  347</span>    Element <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>(*<span class="keyword">this</span>);</div>
-<div class="line"><span class="lineno">  348</span> </div>
-<div class="line"><span class="lineno">  349</span>    <span class="keywordflow">if</span> (mpfr_cmpabs(&amp;b.re, &amp;b.im) &gt;= 0)</div>
-<div class="line"><span class="lineno">  350</span>      {</div>
-<div class="line"><span class="lineno">  351</span>        <span class="comment">// for v = c + d*i,</span></div>
-<div class="line"><span class="lineno">  352</span>        <span class="comment">// p = d/c</span></div>
-<div class="line"><span class="lineno">  353</span>        <span class="comment">// c+di = c(1+p*i), so denom is c(1+p^2)</span></div>
-<div class="line"><span class="lineno">  354</span>        <span class="comment">// which is c + d*p</span></div>
-<div class="line"><span class="lineno">  355</span> </div>
-<div class="line"><span class="lineno">  356</span>        <span class="comment">// double p = v.im/v.re;</span></div>
-<div class="line"><span class="lineno">  357</span>        <span class="comment">// double denom = v.re + p * v.im;</span></div>
-<div class="line"><span class="lineno">  358</span>        <span class="comment">// result.re = (u.re + p*u.im)/denom;</span></div>
-<div class="line"><span class="lineno">  359</span>        <span class="comment">// result.im = (u.im - p*u.re)/denom;</span></div>
-<div class="line"><span class="lineno">  360</span> </div>
-<div class="line"><span class="lineno">  361</span>        mpfr_div(p, &amp;b.im, &amp;b.re, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  362</span>        mpfr_mul(denom, p, &amp;b.im, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  363</span>        mpfr_add(denom, denom, &amp;b.re, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  364</span> </div>
-<div class="line"><span class="lineno">  365</span>        mpfr_mul(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, p, &amp;a.im, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  366</span>        mpfr_add(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;a.re, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  367</span>        mpfr_div(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, denom, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  368</span> </div>
-<div class="line"><span class="lineno">  369</span>        mpfr_mul(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, p, &amp;a.re, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  370</span>        mpfr_neg(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  371</span>        mpfr_add(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;a.im, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  372</span>        mpfr_div(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, denom, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  373</span>      }</div>
-<div class="line"><span class="lineno">  374</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  375</span>      {</div>
-<div class="line"><span class="lineno">  376</span>        <span class="comment">// double p = v.re/v.im;</span></div>
-<div class="line"><span class="lineno">  377</span>        <span class="comment">// double denom = v.im + p * v.re;</span></div>
-<div class="line"><span class="lineno">  378</span>        <span class="comment">// result.re = (u.re * p + u.im)/denom;</span></div>
-<div class="line"><span class="lineno">  379</span>        <span class="comment">// result.im = (-u.re + p * u.im)/denom;</span></div>
-<div class="line"><span class="lineno">  380</span> </div>
-<div class="line"><span class="lineno">  381</span>        mpfr_div(p, &amp;b.re, &amp;b.im, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  382</span>        mpfr_mul(denom, p, &amp;b.re, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  383</span>        mpfr_add(denom, denom, &amp;b.im, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  384</span> </div>
-<div class="line"><span class="lineno">  385</span>        mpfr_mul(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, p, &amp;a.re, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  386</span>        mpfr_add(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;a.im, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  387</span>        mpfr_div(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, denom, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  388</span> </div>
-<div class="line"><span class="lineno">  389</span>        mpfr_mul(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, p, &amp;a.im, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  390</span>        mpfr_sub(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;a.re, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  391</span>        mpfr_div(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, denom, MPFR_RNDN);</div>
-<div class="line"><span class="lineno">  392</span>      }</div>
-<div class="line"><span class="lineno">  393</span>    mpfr_clear(p);</div>
-<div class="line"><span class="lineno">  394</span>    mpfr_clear(denom);</div>
-<div class="line"><span class="lineno">  395</span>    <a class="code hl_function" href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_ad4163b5010df51b6ff9fba518d028470.html#ad4163b5010df51b6ff9fba518d028470">set</a>(res, <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>);</div>
-<div class="line"><span class="lineno">  396</span>  }</div>
-<div class="ttc" id="aclass_m2_1_1_a_ring_c_c_c_a6ca36f68691d04e4535212cbb3a963cf_html_a6ca36f68691d04e4535212cbb3a963cf"><div class="ttname"><a href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_a6ca36f68691d04e4535212cbb3a963cf.html#a6ca36f68691d04e4535212cbb3a963cf">M2::ARingCCC::get_precision</a></div><div class="ttdeci">unsigned long get_precision() const</div><div class="ttdef"><b>Definition</b> <a href="../../d5/d9c/aring-_c_c_c_8hpp_source.html#l00040">aring-CCC.hpp:40</a></div></div>
-<div class="ttc" id="aclass_m2_1_1_a_ring_c_c_c_ad4163b5010df51b6ff9fba518d028470_html_ad4163b5010df51b6ff9fba518d028470"><div class="ttname"><a href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_ad4163b5010df51b6ff9fba518d028470.html#ad4163b5010df51b6ff9fba518d028470">M2::ARingCCC::set</a></div><div class="ttdeci">void set(ElementType &amp;result, const ElementType &amp;a) const</div><div class="ttdef"><b>Definition</b> <a href="../../d5/d9c/aring-_c_c_c_8hpp_source.html#l00115">aring-CCC.hpp:115</a></div></div>
+<p class="definition">Definition at line <a class="el" href="../../d5/d9c/aring-_c_c_c_8hpp_source.html#l00339">339</a> of file <a class="el" href="../../d5/d9c/aring-_c_c_c_8hpp_source.html">aring-CCC.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  342</span>  {</div>
+<div class="line"><span class="lineno">  343</span>    mpfr_t p, denom;</div>
+<div class="line"><span class="lineno">  344</span>    mpfr_init2(p, <a class="code hl_function" href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_a6ca36f68691d04e4535212cbb3a963cf.html#a6ca36f68691d04e4535212cbb3a963cf">get_precision</a>());</div>
+<div class="line"><span class="lineno">  345</span>    mpfr_init2(denom, <a class="code hl_function" href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_a6ca36f68691d04e4535212cbb3a963cf.html#a6ca36f68691d04e4535212cbb3a963cf">get_precision</a>());</div>
+<div class="line"><span class="lineno">  346</span>    Element <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>(*<span class="keyword">this</span>);</div>
+<div class="line"><span class="lineno">  347</span> </div>
+<div class="line"><span class="lineno">  348</span>    <span class="keywordflow">if</span> (mpfr_cmpabs(&amp;b.re, &amp;b.im) &gt;= 0)</div>
+<div class="line"><span class="lineno">  349</span>      {</div>
+<div class="line"><span class="lineno">  350</span>        <span class="comment">// for v = c + d*i,</span></div>
+<div class="line"><span class="lineno">  351</span>        <span class="comment">// p = d/c</span></div>
+<div class="line"><span class="lineno">  352</span>        <span class="comment">// c+di = c(1+p*i), so denom is c(1+p^2)</span></div>
+<div class="line"><span class="lineno">  353</span>        <span class="comment">// which is c + d*p</span></div>
+<div class="line"><span class="lineno">  354</span> </div>
+<div class="line"><span class="lineno">  355</span>        <span class="comment">// double p = v.im/v.re;</span></div>
+<div class="line"><span class="lineno">  356</span>        <span class="comment">// double denom = v.re + p * v.im;</span></div>
+<div class="line"><span class="lineno">  357</span>        <span class="comment">// result.re = (u.re + p*u.im)/denom;</span></div>
+<div class="line"><span class="lineno">  358</span>        <span class="comment">// result.im = (u.im - p*u.re)/denom;</span></div>
+<div class="line"><span class="lineno">  359</span> </div>
+<div class="line"><span class="lineno">  360</span>        mpfr_div(p, &amp;b.im, &amp;b.re, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  361</span>        mpfr_mul(denom, p, &amp;b.im, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  362</span>        mpfr_add(denom, denom, &amp;b.re, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  363</span> </div>
+<div class="line"><span class="lineno">  364</span>        mpfr_mul(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, p, &amp;a.im, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  365</span>        mpfr_add(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;a.re, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  366</span>        mpfr_div(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, denom, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  367</span> </div>
+<div class="line"><span class="lineno">  368</span>        mpfr_mul(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, p, &amp;a.re, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  369</span>        mpfr_neg(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  370</span>        mpfr_add(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;a.im, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  371</span>        mpfr_div(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, denom, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  372</span>      }</div>
+<div class="line"><span class="lineno">  373</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  374</span>      {</div>
+<div class="line"><span class="lineno">  375</span>        <span class="comment">// double p = v.re/v.im;</span></div>
+<div class="line"><span class="lineno">  376</span>        <span class="comment">// double denom = v.im + p * v.re;</span></div>
+<div class="line"><span class="lineno">  377</span>        <span class="comment">// result.re = (u.re * p + u.im)/denom;</span></div>
+<div class="line"><span class="lineno">  378</span>        <span class="comment">// result.im = (-u.re + p * u.im)/denom;</span></div>
+<div class="line"><span class="lineno">  379</span> </div>
+<div class="line"><span class="lineno">  380</span>        mpfr_div(p, &amp;b.re, &amp;b.im, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  381</span>        mpfr_mul(denom, p, &amp;b.re, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  382</span>        mpfr_add(denom, denom, &amp;b.im, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  383</span> </div>
+<div class="line"><span class="lineno">  384</span>        mpfr_mul(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, p, &amp;a.re, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  385</span>        mpfr_add(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;a.im, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  386</span>        mpfr_div(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().re, denom, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  387</span> </div>
+<div class="line"><span class="lineno">  388</span>        mpfr_mul(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, p, &amp;a.im, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  389</span>        mpfr_sub(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;a.re, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  390</span>        mpfr_div(&amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, &amp;<a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.value().im, denom, MPFR_RNDN);</div>
+<div class="line"><span class="lineno">  391</span>      }</div>
+<div class="line"><span class="lineno">  392</span>    mpfr_clear(p);</div>
+<div class="line"><span class="lineno">  393</span>    mpfr_clear(denom);</div>
+<div class="line"><span class="lineno">  394</span>    <a class="code hl_function" href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_ad4163b5010df51b6ff9fba518d028470.html#ad4163b5010df51b6ff9fba518d028470">set</a>(res, <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>);</div>
+<div class="line"><span class="lineno">  395</span>  }</div>
+<div class="ttc" id="aclass_m2_1_1_a_ring_c_c_c_a6ca36f68691d04e4535212cbb3a963cf_html_a6ca36f68691d04e4535212cbb3a963cf"><div class="ttname"><a href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_a6ca36f68691d04e4535212cbb3a963cf.html#a6ca36f68691d04e4535212cbb3a963cf">M2::ARingCCC::get_precision</a></div><div class="ttdeci">unsigned long get_precision() const</div><div class="ttdef"><b>Definition</b> <a href="../../d5/d9c/aring-_c_c_c_8hpp_source.html#l00039">aring-CCC.hpp:39</a></div></div>
+<div class="ttc" id="aclass_m2_1_1_a_ring_c_c_c_ad4163b5010df51b6ff9fba518d028470_html_ad4163b5010df51b6ff9fba518d028470"><div class="ttname"><a href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_ad4163b5010df51b6ff9fba518d028470.html#ad4163b5010df51b6ff9fba518d028470">M2::ARingCCC::set</a></div><div class="ttdeci">void set(ElementType &amp;result, const ElementType &amp;a) const</div><div class="ttdef"><b>Definition</b> <a href="../../d5/d9c/aring-_c_c_c_8hpp_source.html#l00114">aring-CCC.hpp:114</a></div></div>
 <div class="ttc" id="am2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b_html_aeace12b3a5c753d4ece1a0e89acb729b"><div class="ttname"><a href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a></div><div class="ttdeci">VALGRIND_MAKE_MEM_DEFINED &amp; result(result)</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_a6ca36f68691d04e4535212cbb3a963cf.html#a6ca36f68691d04e4535212cbb3a963cf">get_precision()</a>, <a class="el" href="../../de/d31/structcc__struct_a01c7e0ae1aa6afdb88e34089b44e315c.html#a01c7e0ae1aa6afdb88e34089b44e315c">cc_struct::im</a>, <a class="el" href="../../de/d31/structcc__struct_ab0d0e122986378302dd93f5fb27ec281.html#ab0d0e122986378302dd93f5fb27ec281">cc_struct::re</a>, <a class="el" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result()</a>, and <a class="el" href="../../d6/de1/class_m2_1_1_a_ring_c_c_c_ad4163b5010df51b6ff9fba518d028470.html#ad4163b5010df51b6ff9fba518d028470">set()</a>.</p>

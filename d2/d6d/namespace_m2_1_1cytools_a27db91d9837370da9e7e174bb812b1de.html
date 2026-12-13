@@ -127,73 +127,79 @@ $(function(){initNavTree('d2/d6d/namespace_m2_1_1cytools_a27db91d9837370da9e7e17
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d0/dc3/lattice__points_8cpp_source.html#l00027">27</a> of file <a class="el" href="../../d0/dc3/lattice__points_8cpp_source.html">lattice_points.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   34</span>{</div>
-<div class="line"><span class="lineno">   35</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> n_hyps = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(H.size());</div>
-<div class="line"><span class="lineno">   36</span>  <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(n_hyps) != rhs.size())</div>
-<div class="line"><span class="lineno">   37</span>    <span class="keywordflow">throw</span> std::runtime_error(</div>
-<div class="line"><span class="lineno">   38</span>        <span class="stringliteral">&quot;latticePoints: H.size() must equal rhs.size()&quot;</span>);</div>
-<div class="line"><span class="lineno">   39</span>  <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; row : H)</div>
-<div class="line"><span class="lineno">   40</span>    <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(row.size()) != dim)</div>
-<div class="line"><span class="lineno">   41</span>      <span class="keywordflow">throw</span> std::runtime_error(</div>
-<div class="line"><span class="lineno">   42</span>          <span class="stringliteral">&quot;latticePoints: every row of H must have length dim&quot;</span>);</div>
-<div class="line"><span class="lineno">   43</span> </div>
-<div class="line"><span class="lineno">   44</span>  <span class="comment">// Flatten H row-major.</span></div>
-<div class="line"><span class="lineno">   45</span>  std::vector&lt;int&gt; H_flat;</div>
-<div class="line"><span class="lineno">   46</span>  H_flat.reserve(<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(n_hyps) * <span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(dim));</div>
-<div class="line"><span class="lineno">   47</span>  <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; row : H)</div>
-<div class="line"><span class="lineno">   48</span>    H_flat.insert(H_flat.end(), row.begin(), row.end());</div>
-<div class="line"><span class="lineno">   49</span> </div>
-<div class="line"><span class="lineno">   50</span>  std::vector&lt;int&gt; rhs_copy = rhs; <span class="comment">// mutable buffer for non-const C pointer</span></div>
-<div class="line"><span class="lineno">   51</span>  std::vector&lt;std::int32_t&gt; out(<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(max_N_out)</div>
-<div class="line"><span class="lineno">   52</span>                                * <span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(dim));</div>
-<div class="line"><span class="lineno">   53</span> </div>
-<div class="line"><span class="lineno">   54</span>  <span class="keywordtype">long</span> n_out = 0;</div>
-<div class="line"><span class="lineno">   55</span>  <span class="keywordtype">long</span> n_nodes = 0;</div>
-<div class="line"><span class="lineno">   56</span> </div>
-<div class="line"><span class="lineno">   57</span>  <span class="keywordtype">int</span> status = <a class="code hl_function" href="../../db/d61/box__enum_8h_aa29381f7228d6a0400702443a85f4ad5.html#aa29381f7228d6a0400702443a85f4ad5">_box_enum_c</a>(</div>
-<div class="line"><span class="lineno">   58</span>      out.data(),</div>
-<div class="line"><span class="lineno">   59</span>      &amp;n_out,</div>
-<div class="line"><span class="lineno">   60</span>      &amp;n_nodes,</div>
-<div class="line"><span class="lineno">   61</span>      dim,</div>
-<div class="line"><span class="lineno">   62</span>      B,</div>
-<div class="line"><span class="lineno">   63</span>      H_flat.empty() ? <span class="keyword">nullptr</span> : H_flat.data(),</div>
-<div class="line"><span class="lineno">   64</span>      rhs_copy.empty() ? <span class="keyword">nullptr</span> : rhs_copy.data(),</div>
-<div class="line"><span class="lineno">   65</span>      n_hyps,</div>
-<div class="line"><span class="lineno">   66</span>      max_N_out,</div>
-<div class="line"><span class="lineno">   67</span>      max_N_nodes);</div>
-<div class="line"><span class="lineno">   68</span> </div>
-<div class="line"><span class="lineno">   69</span>  <span class="keywordflow">if</span> (status == -1)</div>
-<div class="line"><span class="lineno">   70</span>    <span class="keywordflow">throw</span> std::runtime_error(</div>
-<div class="line"><span class="lineno">   71</span>        <span class="stringliteral">&quot;rawLatticePoints: dim &gt; 256 not supported by box_enum&quot;</span>);</div>
-<div class="line"><span class="lineno">   72</span>  <span class="comment">// status == -2 (max_N_out reached) is intentionally NOT an error: return</span></div>
-<div class="line"><span class="lineno">   73</span>  <span class="comment">// the points collected so far and let the caller detect truncation by</span></div>
-<div class="line"><span class="lineno">   74</span>  <span class="comment">// comparing result.points.size() against max_N_out.</span></div>
-<div class="line"><span class="lineno">   75</span>  <span class="keywordflow">if</span> (status == -3)</div>
-<div class="line"><span class="lineno">   76</span>    <span class="keywordflow">throw</span> std::runtime_error(</div>
-<div class="line"><span class="lineno">   77</span>        <span class="stringliteral">&quot;rawLatticePoints: exceeded max_N_nodes = &quot;</span></div>
-<div class="line"><span class="lineno">   78</span>        + std::to_string(max_N_nodes) + <span class="stringliteral">&quot; search nodes&quot;</span>);</div>
-<div class="line"><span class="lineno">   79</span>  <span class="keywordflow">if</span> (status != 0 &amp;&amp; status != -2)</div>
+<p class="definition">Definition at line <a class="el" href="../../d0/dc3/lattice__points_8cpp_source.html#l00032">32</a> of file <a class="el" href="../../d0/dc3/lattice__points_8cpp_source.html">lattice_points.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   39</span>{</div>
+<div class="line"><span class="lineno">   40</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> n_hyps = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(H.size());</div>
+<div class="line"><span class="lineno">   41</span>  <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(n_hyps) != rhs.size())</div>
+<div class="line"><span class="lineno">   42</span>    <span class="keywordflow">throw</span> std::runtime_error(</div>
+<div class="line"><span class="lineno">   43</span>        <span class="stringliteral">&quot;latticePoints: H.size() must equal rhs.size()&quot;</span>);</div>
+<div class="line"><span class="lineno">   44</span>  <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; row : H)</div>
+<div class="line"><span class="lineno">   45</span>    <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(row.size()) != dim)</div>
+<div class="line"><span class="lineno">   46</span>      <span class="keywordflow">throw</span> std::runtime_error(</div>
+<div class="line"><span class="lineno">   47</span>          <span class="stringliteral">&quot;latticePoints: every row of H must have length dim&quot;</span>);</div>
+<div class="line"><span class="lineno">   48</span> </div>
+<div class="line"><span class="lineno">   49</span>  <span class="keywordflow">if</span> (dim &gt; <a class="code hl_define" href="../../d0/dc3/lattice__points_8cpp_aad8eec7d7fdf1f9380626ccd90e5a359.html#aad8eec7d7fdf1f9380626ccd90e5a359">MAX_SUPPORTED_DIM</a>)</div>
+<div class="line"><span class="lineno">   50</span>    <span class="keywordflow">throw</span> std::runtime_error(</div>
+<div class="line"><span class="lineno">   51</span>        <span class="stringliteral">&quot;rawLatticePoints: dim &gt; 256 not supported by box_enum&quot;</span>);</div>
+<div class="line"><span class="lineno">   52</span>  </div>
+<div class="line"><span class="lineno">   53</span>  <span class="comment">// Flatten H row-major.</span></div>
+<div class="line"><span class="lineno">   54</span>  std::vector&lt;int&gt; H_flat;</div>
+<div class="line"><span class="lineno">   55</span>  H_flat.reserve(<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(n_hyps) * <span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(dim));</div>
+<div class="line"><span class="lineno">   56</span>  <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; row : H)</div>
+<div class="line"><span class="lineno">   57</span>    H_flat.insert(H_flat.end(), row.begin(), row.end());</div>
+<div class="line"><span class="lineno">   58</span> </div>
+<div class="line"><span class="lineno">   59</span>  </div>
+<div class="line"><span class="lineno">   60</span>  std::vector&lt;int&gt; rhs_copy = rhs; <span class="comment">// mutable buffer for non-const C pointer</span></div>
+<div class="line"><span class="lineno">   61</span>  std::vector&lt;std::int32_t&gt; out(<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(max_N_out)</div>
+<div class="line"><span class="lineno">   62</span>                                * <span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(dim));</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>  <span class="keywordtype">long</span> n_out = 0;</div>
+<div class="line"><span class="lineno">   65</span>  <span class="keywordtype">long</span> n_nodes = 0;</div>
+<div class="line"><span class="lineno">   66</span> </div>
+<div class="line"><span class="lineno">   67</span>  <span class="keywordtype">int</span> status = <a class="code hl_function" href="../../db/d61/box__enum_8h_aa29381f7228d6a0400702443a85f4ad5.html#aa29381f7228d6a0400702443a85f4ad5">_box_enum_c</a>(</div>
+<div class="line"><span class="lineno">   68</span>      out.data(),</div>
+<div class="line"><span class="lineno">   69</span>      &amp;n_out,</div>
+<div class="line"><span class="lineno">   70</span>      &amp;n_nodes,</div>
+<div class="line"><span class="lineno">   71</span>      dim,</div>
+<div class="line"><span class="lineno">   72</span>      B,</div>
+<div class="line"><span class="lineno">   73</span>      H_flat.empty() ? <span class="keyword">nullptr</span> : H_flat.data(),</div>
+<div class="line"><span class="lineno">   74</span>      rhs_copy.empty() ? <span class="keyword">nullptr</span> : rhs_copy.data(),</div>
+<div class="line"><span class="lineno">   75</span>      n_hyps,</div>
+<div class="line"><span class="lineno">   76</span>      max_N_out,</div>
+<div class="line"><span class="lineno">   77</span>      max_N_nodes);</div>
+<div class="line"><span class="lineno">   78</span> </div>
+<div class="line"><span class="lineno">   79</span>  <span class="keywordflow">if</span> (status == -1)</div>
 <div class="line"><span class="lineno">   80</span>    <span class="keywordflow">throw</span> std::runtime_error(</div>
-<div class="line"><span class="lineno">   81</span>        <span class="stringliteral">&quot;rawLatticePoints: unknown box_enum status &quot;</span></div>
-<div class="line"><span class="lineno">   82</span>        + std::to_string(status));</div>
-<div class="line"><span class="lineno">   83</span> </div>
-<div class="line"><span class="lineno">   84</span>  <a class="code hl_struct" href="../../d0/de7/struct_m2_1_1cytools_1_1_lattice_points_result.html">LatticePointsResult</a> <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>;</div>
-<div class="line"><span class="lineno">   85</span>  <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.n_nodes = n_nodes;</div>
-<div class="line"><span class="lineno">   86</span>  <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.points.resize(<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(n_out),</div>
-<div class="line"><span class="lineno">   87</span>                       std::vector&lt;int&gt;(<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(dim)));</div>
-<div class="line"><span class="lineno">   88</span>  <span class="keywordflow">for</span> (<span class="keywordtype">long</span> i = 0; i &lt; n_out; ++i)</div>
-<div class="line"><span class="lineno">   89</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> j = 0; j &lt; dim; ++j)</div>
-<div class="line"><span class="lineno">   90</span>      <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.points[<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(i)][<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(j)] =</div>
-<div class="line"><span class="lineno">   91</span>          <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(out[<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(i) * dim + j]);</div>
-<div class="line"><span class="lineno">   92</span> </div>
-<div class="line"><span class="lineno">   93</span>  <span class="keywordflow">return</span> <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>;</div>
-<div class="line"><span class="lineno">   94</span>}</div>
+<div class="line"><span class="lineno">   81</span>        <span class="stringliteral">&quot;rawLatticePoints: dim &gt; 256 not supported by box_enum&quot;</span>);</div>
+<div class="line"><span class="lineno">   82</span>  <span class="comment">// status == -2 (max_N_out reached) is intentionally NOT an error: return</span></div>
+<div class="line"><span class="lineno">   83</span>  <span class="comment">// the points collected so far and let the caller detect truncation by</span></div>
+<div class="line"><span class="lineno">   84</span>  <span class="comment">// comparing result.points.size() against max_N_out.</span></div>
+<div class="line"><span class="lineno">   85</span>  <span class="keywordflow">if</span> (status == -3)</div>
+<div class="line"><span class="lineno">   86</span>    <span class="keywordflow">throw</span> std::runtime_error(</div>
+<div class="line"><span class="lineno">   87</span>        <span class="stringliteral">&quot;rawLatticePoints: exceeded max_N_nodes = &quot;</span></div>
+<div class="line"><span class="lineno">   88</span>        + std::to_string(max_N_nodes) + <span class="stringliteral">&quot; search nodes&quot;</span>);</div>
+<div class="line"><span class="lineno">   89</span>  <span class="keywordflow">if</span> (status != 0 &amp;&amp; status != -2)</div>
+<div class="line"><span class="lineno">   90</span>    <span class="keywordflow">throw</span> std::runtime_error(</div>
+<div class="line"><span class="lineno">   91</span>        <span class="stringliteral">&quot;rawLatticePoints: unknown box_enum status &quot;</span></div>
+<div class="line"><span class="lineno">   92</span>        + std::to_string(status));</div>
+<div class="line"><span class="lineno">   93</span> </div>
+<div class="line"><span class="lineno">   94</span>  <a class="code hl_struct" href="../../d0/de7/struct_m2_1_1cytools_1_1_lattice_points_result.html">LatticePointsResult</a> <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>;</div>
+<div class="line"><span class="lineno">   95</span>  <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.n_nodes = n_nodes;</div>
+<div class="line"><span class="lineno">   96</span>  <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.points.resize(<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(n_out),</div>
+<div class="line"><span class="lineno">   97</span>                       std::vector&lt;int&gt;(<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(dim)));</div>
+<div class="line"><span class="lineno">   98</span>  <span class="keywordflow">for</span> (<span class="keywordtype">long</span> i = 0; i &lt; n_out; ++i)</div>
+<div class="line"><span class="lineno">   99</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> j = 0; j &lt; dim; ++j)</div>
+<div class="line"><span class="lineno">  100</span>      <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>.points[<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(i)][<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(j)] =</div>
+<div class="line"><span class="lineno">  101</span>          <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(out[<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(i) * dim + j]);</div>
+<div class="line"><span class="lineno">  102</span> </div>
+<div class="line"><span class="lineno">  103</span>  <span class="keywordflow">return</span> <a class="code hl_function" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a>;</div>
+<div class="line"><span class="lineno">  104</span>}</div>
 <div class="ttc" id="abox__enum_8h_aa29381f7228d6a0400702443a85f4ad5_html_aa29381f7228d6a0400702443a85f4ad5"><div class="ttname"><a href="../../db/d61/box__enum_8h_aa29381f7228d6a0400702443a85f4ad5.html#aa29381f7228d6a0400702443a85f4ad5">_box_enum_c</a></div><div class="ttdeci">int _box_enum_c(int32_t *restrict out, long *restrict N_out, long *restrict N_nodes, int dim, int B, int *restrict H, int *restrict rhs, int N_hyps, long max_N_out, long max_N_nodes)</div></div>
+<div class="ttc" id="alattice__points_8cpp_aad8eec7d7fdf1f9380626ccd90e5a359_html_aad8eec7d7fdf1f9380626ccd90e5a359"><div class="ttname"><a href="../../d0/dc3/lattice__points_8cpp_aad8eec7d7fdf1f9380626ccd90e5a359.html#aad8eec7d7fdf1f9380626ccd90e5a359">MAX_SUPPORTED_DIM</a></div><div class="ttdeci">#define MAX_SUPPORTED_DIM</div><div class="ttdef"><b>Definition</b> <a href="../../d0/dc3/lattice__points_8cpp_source.html#l00014">lattice_points.cpp:14</a></div></div>
 <div class="ttc" id="am2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b_html_aeace12b3a5c753d4ece1a0e89acb729b"><div class="ttname"><a href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result</a></div><div class="ttdeci">VALGRIND_MAKE_MEM_DEFINED &amp; result(result)</div></div>
 <div class="ttc" id="astruct_m2_1_1cytools_1_1_lattice_points_result_html"><div class="ttname"><a href="../../d0/de7/struct_m2_1_1cytools_1_1_lattice_points_result.html">M2::cytools::LatticePointsResult</a></div><div class="ttdef"><b>Definition</b> <a href="../../d4/d89/lattice__points_8hpp_source.html#l00008">lattice_points.hpp:8</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../db/d61/box__enum_8h_aa29381f7228d6a0400702443a85f4ad5.html#aa29381f7228d6a0400702443a85f4ad5">_box_enum_c()</a>, and <a class="el" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result()</a>.</p>
+<p class="reference">References <a class="el" href="../../db/d61/box__enum_8h_aa29381f7228d6a0400702443a85f4ad5.html#aa29381f7228d6a0400702443a85f4ad5">_box_enum_c()</a>, <a class="el" href="../../d0/dc3/lattice__points_8cpp_aad8eec7d7fdf1f9380626ccd90e5a359.html#aad8eec7d7fdf1f9380626ccd90e5a359">MAX_SUPPORTED_DIM</a>, and <a class="el" href="../../d4/dcc/m2-mem_8cpp_aeace12b3a5c753d4ece1a0e89acb729b.html#aeace12b3a5c753d4ece1a0e89acb729b">result()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../d4/de8/group__cones_gaf6255e4890860b12e7d55ccd190c3eb7.html#gaf6255e4890860b12e7d55ccd190c3eb7">rawLatticePoints()</a>.</p>
 

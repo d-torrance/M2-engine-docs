@@ -2,7 +2,7 @@ var class_m2_1_1_a_ring_r_r_r =
 [
     [ "elem", "dd/d9e/class_m2_1_1_a_ring_r_r_r_a9e3bf66878cf58341d06eabdf726864a.html#a9e3bf66878cf58341d06eabdf726864a", null ],
     [ "ElementType", "dd/d9e/class_m2_1_1_a_ring_r_r_r_aa47716308a33493ab12c0b87b48151e4.html#aa47716308a33493ab12c0b87b48151e4", null ],
-    [ "ARingRRR", "dd/d9e/class_m2_1_1_a_ring_r_r_r_a44956477df9f41fd3b09779be51b0676.html#a44956477df9f41fd3b09779be51b0676", null ],
+    [ "ARingRRR", "dd/d9e/class_m2_1_1_a_ring_r_r_r_a38a563a098a712e683d515c491d7b2ae.html#a38a563a098a712e683d515c491d7b2ae", null ],
     [ "abs", "dd/d9e/class_m2_1_1_a_ring_r_r_r_a43f633842dfde279bd7a41d962bcc9bc.html#a43f633842dfde279bd7a41d962bcc9bc", null ],
     [ "abs_squared", "dd/d9e/class_m2_1_1_a_ring_r_r_r_abaeb1c6555d57c90862daa017554fde8.html#abaeb1c6555d57c90862daa017554fde8", null ],
     [ "add", "dd/d9e/class_m2_1_1_a_ring_r_r_r_ac7acdc7f7366afa10d2215cef44eb0fc.html#ac7acdc7f7366afa10d2215cef44eb0fc", null ],

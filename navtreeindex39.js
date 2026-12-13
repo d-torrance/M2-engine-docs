@@ -1,5 +1,7 @@
 var NAVTREEINDEX39 =
 {
+"d9/db1/class_monoid_a6dc51efb6111493715f1147fde655216.html#a6dc51efb6111493715f1147fde655216":[5,0,205,30],
+"d9/db1/class_monoid_a6f3936578edf5076153f30833bc552fe.html#a6f3936578edf5076153f30833bc552fe":[5,0,205,41],
 "d9/db1/class_monoid_a7091a8ca2338bab21ca31108e69c8001.html#a7091a8ca2338bab21ca31108e69c8001":[5,0,205,75],
 "d9/db1/class_monoid_a7675ab63287134c13c826ac4e9d34c41.html#a7675ab63287134c13c826ac4e9d34c41":[5,0,205,25],
 "d9/db1/class_monoid_a78250e6ab25051810ee5f676bbd7c20d.html#a78250e6ab25051810ee5f676bbd7c20d":[5,0,205,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX39 =
 "da/d01/classdoubling__stash.html":[5,0,58],
 "da/d01/classdoubling__stash_a34ec9ffda7d3e6bd00c49709629ac3a0.html#a34ec9ffda7d3e6bd00c49709629ac3a0":[5,0,58,5],
 "da/d01/classdoubling__stash_a6471630214f82f8cb9a5e6e39589bc84.html#a6471630214f82f8cb9a5e6e39589bc84":[5,0,58,6],
-"da/d01/classdoubling__stash_a71b5d48b028c01a8dce97011ba207dd6.html#a71b5d48b028c01a8dce97011ba207dd6":[5,0,58,1],
-"da/d01/classdoubling__stash_a7d845c831b4dd09263b162e6a96ffee3.html#a7d845c831b4dd09263b162e6a96ffee3":[5,0,58,0],
-"da/d01/classdoubling__stash_a8a336d1fc410b984768e913f041600a3.html#a8a336d1fc410b984768e913f041600a3":[5,0,58,7]
+"da/d01/classdoubling__stash_a71b5d48b028c01a8dce97011ba207dd6.html#a71b5d48b028c01a8dce97011ba207dd6":[5,0,58,1]
 };

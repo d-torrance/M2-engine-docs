@@ -1,5 +1,7 @@
 var NAVTREEINDEX36 =
 {
+"d8/ded/class_naive_dedup_polynomial_heap_a0082ceee8be8debd062fc088024196d5.html#a0082ceee8be8debd062fc088024196d5":[5,0,236,14],
+"d8/ded/class_naive_dedup_polynomial_heap_a025a578b10e92ea02c57f0c2158b1f87.html#a025a578b10e92ea02c57f0c2158b1f87":[5,0,236,7],
 "d8/ded/class_naive_dedup_polynomial_heap_a163c877296fc63cacb879759da828660.html#a163c877296fc63cacb879759da828660":[5,0,236,9],
 "d8/ded/class_naive_dedup_polynomial_heap_a25e1b9424d1316816276309250b3cf76.html#a25e1b9424d1316816276309250b3cf76":[5,0,236,15],
 "d8/ded/class_naive_dedup_polynomial_heap_a289e041948fbef8d514322237e2c9003.html#a289e041948fbef8d514322237e2c9003":[5,0,236,11],
@@ -247,7 +249,5 @@ var NAVTREEINDEX36 =
 "d9/d02/class_b_i_basis_1_1_polynom_a851f427e4c35d4c0a1ca848132908523.html#a851f427e4c35d4c0a1ca848132908523":[4,0,0,10,7],
 "d9/d02/class_b_i_basis_1_1_polynom_a851f427e4c35d4c0a1ca848132908523.html#a851f427e4c35d4c0a1ca848132908523":[5,0,0,10,7],
 "d9/d02/class_b_i_basis_1_1_polynom_a89d62d18e0c8a83accd13b02bd212cdd.html#a89d62d18e0c8a83accd13b02bd212cdd":[4,0,0,10,10],
-"d9/d02/class_b_i_basis_1_1_polynom_a89d62d18e0c8a83accd13b02bd212cdd.html#a89d62d18e0c8a83accd13b02bd212cdd":[5,0,0,10,10],
-"d9/d02/class_b_i_basis_1_1_polynom_a9f8b68ca0728a15c615fc9187ed764e6.html#a9f8b68ca0728a15c615fc9187ed764e6":[4,0,0,10,9],
-"d9/d02/class_b_i_basis_1_1_polynom_a9f8b68ca0728a15c615fc9187ed764e6.html#a9f8b68ca0728a15c615fc9187ed764e6":[5,0,0,10,9]
+"d9/d02/class_b_i_basis_1_1_polynom_a89d62d18e0c8a83accd13b02bd212cdd.html#a89d62d18e0c8a83accd13b02bd212cdd":[5,0,0,10,10]
 };

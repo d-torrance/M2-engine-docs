@@ -1,5 +1,7 @@
 var NAVTREEINDEX46 =
 {
+"db/dc0/comb_8cpp_source.html":[6,0,0,0,35],
+"db/dc3/struct_coefficient_ring_type.html":[5,0,35],
 "db/dc3/struct_coefficient_ring_type_a5e4200103568520ad84641f18c2db5bd.html#a5e4200103568520ad84641f18c2db5bd":[5,0,35,0],
 "db/dc4/_ring_z_z_test_8cpp.html":[6,0,0,0,23,36],
 "db/dc4/_ring_z_z_test_8cpp_a1b95817abccd9a4a311b0b0b1e835254.html#a1b95817abccd9a4a311b0b0b1e835254":[6,0,0,0,23,36,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX46 =
 "dc/d2a/classres__pair_a90345f4af945668c5106760cfc2d7a4a.html#a90345f4af945668c5106760cfc2d7a4a":[5,0,293,4],
 "dc/d2a/classres__pair_a9a2f16946bf6f3967f8ee6e97bf76bf7.html#a9a2f16946bf6f3967f8ee6e97bf76bf7":[5,0,293,6],
 "dc/d2a/classres__pair_abaa5e48ccedad8f2747d5d3c826b4822.html#abaa5e48ccedad8f2747d5d3c826b4822":[5,0,293,15],
-"dc/d2a/classres__pair_ad18ebe395589f6811bd7477fe2e4dbe2.html#ad18ebe395589f6811bd7477fe2e4dbe2":[5,0,293,1],
-"dc/d2a/classres__pair_af77efdb2787ba30a66ad1fc7d631cd20.html#af77efdb2787ba30a66ad1fc7d631cd20":[5,0,293,7],
-"dc/d2a/struct_schreyer_order__symm.html":[5,0,323]
+"dc/d2a/classres__pair_ad18ebe395589f6811bd7477fe2e4dbe2.html#ad18ebe395589f6811bd7477fe2e4dbe2":[5,0,293,1]
 };

@@ -389,113 +389,111 @@ $(function(){initNavTree('d8/d5d/_basic_poly_list_parser_8cpp_source.html','../.
 <div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>          <span class="keywordflow">continue</span>;</div>
 <div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>        }</div>
 <div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span> </div>
-<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>      <a class="code hl_class" href="../../d3/d9f/class_basic_poly.html">BasicPoly</a> F;</div>
-<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>      <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a8ef11cc15535d7f1788ed83c0cd24c96.html#a8ef11cc15535d7f1788ed83c0cd24c96">parseBasicPoly</a>(thisline, idenMap, F);</div>
-<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>      Fs.push_back(F);</div>
-<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>    }</div>
-<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>  <span class="keywordflow">return</span> Fs;</div>
-<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>}</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>      Fs.emplace_back();</div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>      <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a8ef11cc15535d7f1788ed83c0cd24c96.html#a8ef11cc15535d7f1788ed83c0cd24c96">parseBasicPoly</a>(thisline, idenMap, Fs.back());</div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>    }</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>  <span class="keywordflow">return</span> Fs;</div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>}</div>
 </div>
-<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span> </div>
-<div class="foldopen" id="foldopen00287" data-start="{" data-end="}">
-<div class="line"><a id="l00287" name="l00287"></a><span class="lineno"><a class="line" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a6f5e99615229a89a64e45b59cb42cad1.html#a6f5e99615229a89a64e45b59cb42cad1">  287</a></span><a class="code hl_typedef" href="../../d4/d6d/_basic_poly_list_8hpp_a24fbc5f5eec7472cd3ee08f9f323741e.html#a24fbc5f5eec7472cd3ee08f9f323741e">BasicPolyList</a> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_adcc9b7284b86315c071505f7a3ad3d71.html#adcc9b7284b86315c071505f7a3ad3d71">parseBasicPolyListFromString</a>(std::string contents, std::vector&lt;std::string&gt; varnames)</div>
-<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span><span class="comment">// The string should contain a polynomial per line, although lines starting with # are ignored.</span></div>
-<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>{</div>
-<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>  <a class="code hl_class" href="../../da/d49/class_identifier_hash.html">IdentifierHash</a> idenMap {varnames};</div>
-<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>  <span class="keywordflow">return</span> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_adcc9b7284b86315c071505f7a3ad3d71.html#adcc9b7284b86315c071505f7a3ad3d71">parseBasicPolyListFromString</a>(contents, idenMap);</div>
-<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>}</div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span> </div>
+<div class="foldopen" id="foldopen00286" data-start="{" data-end="}">
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno"><a class="line" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a6f5e99615229a89a64e45b59cb42cad1.html#a6f5e99615229a89a64e45b59cb42cad1">  286</a></span><a class="code hl_typedef" href="../../d4/d6d/_basic_poly_list_8hpp_a24fbc5f5eec7472cd3ee08f9f323741e.html#a24fbc5f5eec7472cd3ee08f9f323741e">BasicPolyList</a> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_adcc9b7284b86315c071505f7a3ad3d71.html#adcc9b7284b86315c071505f7a3ad3d71">parseBasicPolyListFromString</a>(std::string contents, std::vector&lt;std::string&gt; varnames)</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span><span class="comment">// The string should contain a polynomial per line, although lines starting with # are ignored.</span></div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>{</div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>  <a class="code hl_class" href="../../da/d49/class_identifier_hash.html">IdentifierHash</a> idenMap {varnames};</div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>  <span class="keywordflow">return</span> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_adcc9b7284b86315c071505f7a3ad3d71.html#adcc9b7284b86315c071505f7a3ad3d71">parseBasicPolyListFromString</a>(contents, idenMap);</div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>}</div>
 </div>
-<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span></div>
-<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span><span class="comment">// MSolve specific functions //</span></div>
-<div class="foldopen" id="foldopen00297" data-start="{" data-end="}">
-<div class="line"><a id="l00297" name="l00297"></a><span class="lineno"><a class="line" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a312c5a51b8a8c66d75a12052cc32d975.html#a312c5a51b8a8c66d75a12052cc32d975">  297</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a312c5a51b8a8c66d75a12052cc32d975.html#a312c5a51b8a8c66d75a12052cc32d975">lineContainsVars</a>(std::string_view&amp; line) <span class="comment">// if returns true, line now contains the part of the line with the variable names.</span></div>
-<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>{</div>
-<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>  std::string varHeader {<span class="stringliteral">&quot;#variable order:&quot;</span>};</div>
-<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>  <span class="keywordflow">if</span> (line.compare(0, varHeader.size(), varHeader) != 0)</div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>  line.remove_prefix(varHeader.size());</div>
-<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>  <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>}</div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span></div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span><span class="comment">// MSolve specific functions //</span></div>
+<div class="foldopen" id="foldopen00296" data-start="{" data-end="}">
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno"><a class="line" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a312c5a51b8a8c66d75a12052cc32d975.html#a312c5a51b8a8c66d75a12052cc32d975">  296</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a312c5a51b8a8c66d75a12052cc32d975.html#a312c5a51b8a8c66d75a12052cc32d975">lineContainsVars</a>(std::string_view&amp; line) <span class="comment">// if returns true, line now contains the part of the line with the variable names.</span></div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>{</div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>  std::string varHeader {<span class="stringliteral">&quot;#variable order:&quot;</span>};</div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>  <span class="keywordflow">if</span> (line.compare(0, varHeader.size(), varHeader) != 0)</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>  line.remove_prefix(varHeader.size());</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>  <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>}</div>
 </div>
-<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span> </div>
-<div class="foldopen" id="foldopen00306" data-start="{" data-end="}">
-<div class="line"><a id="l00306" name="l00306"></a><span class="lineno"><a class="line" href="../../d8/d5d/_basic_poly_list_parser_8cpp_abf790415d37a863639c120d0858cd04f.html#abf790415d37a863639c120d0858cd04f">  306</a></span><a class="code hl_typedef" href="../../d4/d6d/_basic_poly_list_8hpp_a24fbc5f5eec7472cd3ee08f9f323741e.html#a24fbc5f5eec7472cd3ee08f9f323741e">BasicPolyList</a> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_abf790415d37a863639c120d0858cd04f.html#abf790415d37a863639c120d0858cd04f">parseMsolveFromString</a>(std::string contents)</div>
-<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>{</div>
-<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>  <span class="comment">// Read in file</span></div>
-<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>  <span class="comment">// Read in enough of the header to get identifiers</span></div>
-<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span> </div>
-<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>  <a class="code hl_class" href="../../da/d49/class_identifier_hash.html">IdentifierHash</a> idenMap;</div>
-<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>  std::string_view fileView { contents };</div>
-<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span> </div>
-<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>  <a class="code hl_typedef" href="../../d4/d6d/_basic_poly_list_8hpp_a24fbc5f5eec7472cd3ee08f9f323741e.html#a24fbc5f5eec7472cd3ee08f9f323741e">BasicPolyList</a> Fs;</div>
-<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>  <span class="keywordflow">while</span> (fileView.size() &gt; 0)</div>
-<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>    {</div>
-<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>      std::string_view thisline = <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a5c75a053c83666b99a2ff21af263d66e.html#a5c75a053c83666b99a2ff21af263d66e">next_line</a>(fileView);</div>
-<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span> </div>
-<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>      <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a312c5a51b8a8c66d75a12052cc32d975.html#a312c5a51b8a8c66d75a12052cc32d975">lineContainsVars</a>(thisline))</div>
-<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>        {</div>
-<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>          std::vector&lt;std::string&gt; idenList = <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a8838076fa3e4bd00374f84757c0d2e5b.html#a8838076fa3e4bd00374f84757c0d2e5b">readIdentifierList</a>(thisline);</div>
-<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>          <span class="comment">/*</span></div>
-<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span><span class="comment">            std::cout &lt;&lt; &quot;-- idenList&quot; &lt;&lt; std::endl;</span></div>
-<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span><span class="comment">          for (auto&amp; id : idenList)</span></div>
-<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span><span class="comment">            std::cout &lt;&lt; id &lt;&lt; std::endl;</span></div>
-<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span><span class="comment">          */</span></div>
-<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>          idenMap = { idenList };</div>
-<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>          <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>        }</div>
-<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span> </div>
-<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>      <span class="keywordflow">if</span> (thisline.size() == 0 or thisline[0] == <span class="charliteral">&#39;#&#39;</span> or thisline[0] == <span class="charliteral">&#39;]&#39;</span>)</div>
-<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>        {</div>
-<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>          <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span>        }</div>
-<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span> </div>
-<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span>      <a class="code hl_class" href="../../d3/d9f/class_basic_poly.html">BasicPoly</a> F;</div>
-<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>      <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a8ef11cc15535d7f1788ed83c0cd24c96.html#a8ef11cc15535d7f1788ed83c0cd24c96">parseBasicPoly</a>(thisline, idenMap, F);</div>
-<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span>      Fs.push_back(F);</div>
-<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>    }</div>
-<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>  <span class="keywordflow">return</span> Fs;</div>
-<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>}</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span> </div>
+<div class="foldopen" id="foldopen00305" data-start="{" data-end="}">
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno"><a class="line" href="../../d8/d5d/_basic_poly_list_parser_8cpp_abf790415d37a863639c120d0858cd04f.html#abf790415d37a863639c120d0858cd04f">  305</a></span><a class="code hl_typedef" href="../../d4/d6d/_basic_poly_list_8hpp_a24fbc5f5eec7472cd3ee08f9f323741e.html#a24fbc5f5eec7472cd3ee08f9f323741e">BasicPolyList</a> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_abf790415d37a863639c120d0858cd04f.html#abf790415d37a863639c120d0858cd04f">parseMsolveFromString</a>(std::string contents)</div>
+<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>{</div>
+<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>  <span class="comment">// Read in file</span></div>
+<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>  <span class="comment">// Read in enough of the header to get identifiers</span></div>
+<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span> </div>
+<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>  <a class="code hl_class" href="../../da/d49/class_identifier_hash.html">IdentifierHash</a> idenMap;</div>
+<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>  std::string_view fileView { contents };</div>
+<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span> </div>
+<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>  <a class="code hl_typedef" href="../../d4/d6d/_basic_poly_list_8hpp_a24fbc5f5eec7472cd3ee08f9f323741e.html#a24fbc5f5eec7472cd3ee08f9f323741e">BasicPolyList</a> Fs;</div>
+<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>  <span class="keywordflow">while</span> (fileView.size() &gt; 0)</div>
+<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>    {</div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>      std::string_view thisline = <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a5c75a053c83666b99a2ff21af263d66e.html#a5c75a053c83666b99a2ff21af263d66e">next_line</a>(fileView);</div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span> </div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>      <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a312c5a51b8a8c66d75a12052cc32d975.html#a312c5a51b8a8c66d75a12052cc32d975">lineContainsVars</a>(thisline))</div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>        {</div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>          std::vector&lt;std::string&gt; idenList = <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a8838076fa3e4bd00374f84757c0d2e5b.html#a8838076fa3e4bd00374f84757c0d2e5b">readIdentifierList</a>(thisline);</div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>          <span class="comment">/*</span></div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span><span class="comment">            std::cout &lt;&lt; &quot;-- idenList&quot; &lt;&lt; std::endl;</span></div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span><span class="comment">          for (auto&amp; id : idenList)</span></div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span><span class="comment">            std::cout &lt;&lt; id &lt;&lt; std::endl;</span></div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span><span class="comment">          */</span></div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>          idenMap = { idenList };</div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>          <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>        }</div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span> </div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>      <span class="keywordflow">if</span> (thisline.size() == 0 or thisline[0] == <span class="charliteral">&#39;#&#39;</span> or thisline[0] == <span class="charliteral">&#39;]&#39;</span>)</div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>        {</div>
+<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>          <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>        }</div>
+<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span> </div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>      Fs.emplace_back();</div>
+<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span>      <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a8ef11cc15535d7f1788ed83c0cd24c96.html#a8ef11cc15535d7f1788ed83c0cd24c96">parseBasicPoly</a>(thisline, idenMap, Fs.back());</div>
+<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>    }</div>
+<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span>  <span class="keywordflow">return</span> Fs;</div>
+<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>}</div>
 </div>
-<div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span> </div>
-<div class="foldopen" id="foldopen00343" data-start="{" data-end="}">
-<div class="line"><a id="l00343" name="l00343"></a><span class="lineno"><a class="line" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a5dc73a88df4a9328200fb6cec3e857b1.html#a5dc73a88df4a9328200fb6cec3e857b1">  343</a></span><a class="code hl_typedef" href="../../d4/d6d/_basic_poly_list_8hpp_a24fbc5f5eec7472cd3ee08f9f323741e.html#a24fbc5f5eec7472cd3ee08f9f323741e">BasicPolyList</a> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a5dc73a88df4a9328200fb6cec3e857b1.html#a5dc73a88df4a9328200fb6cec3e857b1">parseMsolveFile</a>(std::string filename)</div>
-<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>{</div>
-<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>  std::string fileContents { <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a60c901978b8ffa7d7ba4654adabe979d.html#a60c901978b8ffa7d7ba4654adabe979d">readEntireFile</a>(filename) };</div>
-<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span>  <span class="keywordflow">return</span> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_abf790415d37a863639c120d0858cd04f.html#abf790415d37a863639c120d0858cd04f">parseMsolveFromString</a>(fileContents);</div>
-<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>}</div>
+<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span> </div>
+<div class="foldopen" id="foldopen00341" data-start="{" data-end="}">
+<div class="line"><a id="l00341" name="l00341"></a><span class="lineno"><a class="line" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a5dc73a88df4a9328200fb6cec3e857b1.html#a5dc73a88df4a9328200fb6cec3e857b1">  341</a></span><a class="code hl_typedef" href="../../d4/d6d/_basic_poly_list_8hpp_a24fbc5f5eec7472cd3ee08f9f323741e.html#a24fbc5f5eec7472cd3ee08f9f323741e">BasicPolyList</a> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a5dc73a88df4a9328200fb6cec3e857b1.html#a5dc73a88df4a9328200fb6cec3e857b1">parseMsolveFile</a>(std::string filename)</div>
+<div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span>{</div>
+<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>  std::string fileContents { <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_a60c901978b8ffa7d7ba4654adabe979d.html#a60c901978b8ffa7d7ba4654adabe979d">readEntireFile</a>(filename) };</div>
+<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>  <span class="keywordflow">return</span> <a class="code hl_function" href="../../d8/d5d/_basic_poly_list_parser_8cpp_abf790415d37a863639c120d0858cd04f.html#abf790415d37a863639c120d0858cd04f">parseMsolveFromString</a>(fileContents);</div>
+<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>}</div>
 </div>
-<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span> </div>
-<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span><span class="comment">// TODO:</span></div>
-<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span><span class="comment">//   readMSolveHeader: returns vector of strings, characteristic, and monomial order, and number of polynomials.</span></div>
-<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span><span class="comment">//     input format: first line is list of variables</span></div>
-<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span><span class="comment">//                   second line is characteristic</span></div>
-<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span><span class="comment">//                   what about monomial order? (is that done in file or on command line?)</span></div>
-<div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span><span class="comment">//   parsing: should give errors, not infinite loops!</span></div>
-<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span> </div>
-<div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span><span class="comment">// BasicPolyList: should have a memoryUsed function.</span></div>
-<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span><span class="comment">// Monoid: should return std::vector&lt;std::string&gt; of variable names.</span></div>
-<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span><span class="comment">//</span></div>
-<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span> </div>
-<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span><span class="comment">// TODO: read sparse matrix, first line is `#rows #cols`, each line is of the form e.g. `0 5 2*x^2*y^2-3*x*y`</span></div>
-<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span><span class="comment">//  how to end it?</span></div>
-<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span><span class="comment">// TODO: read dense matrix, first line is `#rows #cols`, each line is of the form e.g. `2*x^2*y^2-3*x*y`</span></div>
-<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span> </div>
-<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span><span class="comment">// Local Variables:</span></div>
-<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span><span class="comment">// indent-tabs-mode: nil</span></div>
-<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span><span class="comment">// End:</span></div>
+<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span> </div>
+<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span><span class="comment">// TODO:</span></div>
+<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span><span class="comment">//   readMSolveHeader: returns vector of strings, characteristic, and monomial order, and number of polynomials.</span></div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span><span class="comment">//     input format: first line is list of variables</span></div>
+<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span><span class="comment">//                   second line is characteristic</span></div>
+<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span><span class="comment">//                   what about monomial order? (is that done in file or on command line?)</span></div>
+<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span><span class="comment">//   parsing: should give errors, not infinite loops!</span></div>
+<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span> </div>
+<div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span><span class="comment">// BasicPolyList: should have a memoryUsed function.</span></div>
+<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span><span class="comment">// Monoid: should return std::vector&lt;std::string&gt; of variable names.</span></div>
+<div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span><span class="comment">//</span></div>
+<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span> </div>
+<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span><span class="comment">// TODO: read sparse matrix, first line is `#rows #cols`, each line is of the form e.g. `0 5 2*x^2*y^2-3*x*y`</span></div>
+<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span><span class="comment">//  how to end it?</span></div>
+<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span><span class="comment">// TODO: read dense matrix, first line is `#rows #cols`, each line is of the form e.g. `2*x^2*y^2-3*x*y`</span></div>
+<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span> </div>
+<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span><span class="comment">// Local Variables:</span></div>
+<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span><span class="comment">// indent-tabs-mode: nil</span></div>
+<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span><span class="comment">// End:</span></div>
 <div class="ttc" id="a_basic_poly_8hpp_html"><div class="ttname"><a href="../../d7/d65/_basic_poly_8hpp.html">BasicPoly.hpp</a></div></div>
 <div class="ttc" id="a_basic_poly_list_8hpp_a24fbc5f5eec7472cd3ee08f9f323741e_html_a24fbc5f5eec7472cd3ee08f9f323741e"><div class="ttname"><a href="../../d4/d6d/_basic_poly_list_8hpp_a24fbc5f5eec7472cd3ee08f9f323741e.html#a24fbc5f5eec7472cd3ee08f9f323741e">BasicPolyList</a></div><div class="ttdeci">std::vector&lt; BasicPoly &gt; BasicPolyList</div><div class="ttdef"><b>Definition</b> <a href="../../d4/d6d/_basic_poly_list_8hpp_source.html#l00022">BasicPolyList.hpp:22</a></div></div>
 <div class="ttc" id="a_basic_poly_list_parser_8cpp_a0e64ee6f5c0bc61c161bc78e13ce5cfb_html_a0e64ee6f5c0bc61c161bc78e13ce5cfb"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_a0e64ee6f5c0bc61c161bc78e13ce5cfb.html#a0e64ee6f5c0bc61c161bc78e13ce5cfb">readIdentifier</a></div><div class="ttdeci">int readIdentifier(const std::string_view &amp;str, const IdentifierHash &amp;map, size_t &amp;begin_loc, size_t end_loc)</div><div class="ttdef"><b>Definition</b> <a href="#l00096">BasicPolyListParser.cpp:96</a></div></div>
-<div class="ttc" id="a_basic_poly_list_parser_8cpp_a312c5a51b8a8c66d75a12052cc32d975_html_a312c5a51b8a8c66d75a12052cc32d975"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_a312c5a51b8a8c66d75a12052cc32d975.html#a312c5a51b8a8c66d75a12052cc32d975">lineContainsVars</a></div><div class="ttdeci">bool lineContainsVars(std::string_view &amp;line)</div><div class="ttdef"><b>Definition</b> <a href="#l00297">BasicPolyListParser.cpp:297</a></div></div>
+<div class="ttc" id="a_basic_poly_list_parser_8cpp_a312c5a51b8a8c66d75a12052cc32d975_html_a312c5a51b8a8c66d75a12052cc32d975"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_a312c5a51b8a8c66d75a12052cc32d975.html#a312c5a51b8a8c66d75a12052cc32d975">lineContainsVars</a></div><div class="ttdeci">bool lineContainsVars(std::string_view &amp;line)</div><div class="ttdef"><b>Definition</b> <a href="#l00296">BasicPolyListParser.cpp:296</a></div></div>
 <div class="ttc" id="a_basic_poly_list_parser_8cpp_a367c3d3ce2c3ea98d44753dddaa5373b_html_a367c3d3ce2c3ea98d44753dddaa5373b"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_a367c3d3ce2c3ea98d44753dddaa5373b.html#a367c3d3ce2c3ea98d44753dddaa5373b">readInteger_mpz_class</a></div><div class="ttdeci">mpz_class readInteger_mpz_class(const std::string_view &amp;str, size_t &amp;begin_loc, size_t end_loc)</div><div class="ttdef"><b>Definition</b> <a href="#l00078">BasicPolyListParser.cpp:78</a></div></div>
 <div class="ttc" id="a_basic_poly_list_parser_8cpp_a3843aabdf657fd667107f169071ed094_html_a3843aabdf657fd667107f169071ed094"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_a3843aabdf657fd667107f169071ed094.html#a3843aabdf657fd667107f169071ed094">skipWhitespace</a></div><div class="ttdeci">void skipWhitespace(const std::string_view &amp;str, size_t &amp;begin_loc, size_t end_loc)</div><div class="ttdef"><b>Definition</b> <a href="#l00131">BasicPolyListParser.cpp:131</a></div></div>
 <div class="ttc" id="a_basic_poly_list_parser_8cpp_a5c75a053c83666b99a2ff21af263d66e_html_a5c75a053c83666b99a2ff21af263d66e"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_a5c75a053c83666b99a2ff21af263d66e.html#a5c75a053c83666b99a2ff21af263d66e">next_line</a></div><div class="ttdeci">std::string_view next_line(std::string_view &amp;str)</div><div class="ttdef"><b>Definition</b> <a href="#l00022">BasicPolyListParser.cpp:22</a></div></div>
-<div class="ttc" id="a_basic_poly_list_parser_8cpp_a5dc73a88df4a9328200fb6cec3e857b1_html_a5dc73a88df4a9328200fb6cec3e857b1"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_a5dc73a88df4a9328200fb6cec3e857b1.html#a5dc73a88df4a9328200fb6cec3e857b1">parseMsolveFile</a></div><div class="ttdeci">BasicPolyList parseMsolveFile(std::string filename)</div><div class="ttdef"><b>Definition</b> <a href="#l00343">BasicPolyListParser.cpp:343</a></div></div>
+<div class="ttc" id="a_basic_poly_list_parser_8cpp_a5dc73a88df4a9328200fb6cec3e857b1_html_a5dc73a88df4a9328200fb6cec3e857b1"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_a5dc73a88df4a9328200fb6cec3e857b1.html#a5dc73a88df4a9328200fb6cec3e857b1">parseMsolveFile</a></div><div class="ttdeci">BasicPolyList parseMsolveFile(std::string filename)</div><div class="ttdef"><b>Definition</b> <a href="#l00341">BasicPolyListParser.cpp:341</a></div></div>
 <div class="ttc" id="a_basic_poly_list_parser_8cpp_a60c901978b8ffa7d7ba4654adabe979d_html_a60c901978b8ffa7d7ba4654adabe979d"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_a60c901978b8ffa7d7ba4654adabe979d.html#a60c901978b8ffa7d7ba4654adabe979d">readEntireFile</a></div><div class="ttdeci">std::string readEntireFile(const std::string &amp;fileName)</div><div class="ttdef"><b>Definition</b> <a href="#l00008">BasicPolyListParser.cpp:8</a></div></div>
 <div class="ttc" id="a_basic_poly_list_parser_8cpp_a8838076fa3e4bd00374f84757c0d2e5b_html_a8838076fa3e4bd00374f84757c0d2e5b"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_a8838076fa3e4bd00374f84757c0d2e5b.html#a8838076fa3e4bd00374f84757c0d2e5b">readIdentifierList</a></div><div class="ttdeci">std::vector&lt; std::string &gt; readIdentifierList(const std::string_view line)</div><div class="ttdef"><b>Definition</b> <a href="#l00113">BasicPolyListParser.cpp:113</a></div></div>
 <div class="ttc" id="a_basic_poly_list_parser_8cpp_a8ef11cc15535d7f1788ed83c0cd24c96_html_a8ef11cc15535d7f1788ed83c0cd24c96"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_a8ef11cc15535d7f1788ed83c0cd24c96.html#a8ef11cc15535d7f1788ed83c0cd24c96">parseBasicPoly</a></div><div class="ttdeci">void parseBasicPoly(const std::string_view &amp;str, const IdentifierHash &amp;idenHash, BasicPoly &amp;result)</div><div class="ttdoc">This version is a potentially faster alternative when reading many polynomials.</div><div class="ttdef"><b>Definition</b> <a href="#l00148">BasicPolyListParser.cpp:148</a></div></div>
 <div class="ttc" id="a_basic_poly_list_parser_8cpp_ab365e97ab05c9553f49a8e60073b7295_html_ab365e97ab05c9553f49a8e60073b7295"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_ab365e97ab05c9553f49a8e60073b7295.html#ab365e97ab05c9553f49a8e60073b7295">readInteger_long</a></div><div class="ttdeci">long readInteger_long(const std::string_view &amp;str, size_t &amp;begin_loc, size_t end_loc)</div><div class="ttdef"><b>Definition</b> <a href="#l00052">BasicPolyListParser.cpp:52</a></div></div>
-<div class="ttc" id="a_basic_poly_list_parser_8cpp_abf790415d37a863639c120d0858cd04f_html_abf790415d37a863639c120d0858cd04f"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_abf790415d37a863639c120d0858cd04f.html#abf790415d37a863639c120d0858cd04f">parseMsolveFromString</a></div><div class="ttdeci">BasicPolyList parseMsolveFromString(std::string contents)</div><div class="ttdef"><b>Definition</b> <a href="#l00306">BasicPolyListParser.cpp:306</a></div></div>
+<div class="ttc" id="a_basic_poly_list_parser_8cpp_abf790415d37a863639c120d0858cd04f_html_abf790415d37a863639c120d0858cd04f"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_abf790415d37a863639c120d0858cd04f.html#abf790415d37a863639c120d0858cd04f">parseMsolveFromString</a></div><div class="ttdeci">BasicPolyList parseMsolveFromString(std::string contents)</div><div class="ttdef"><b>Definition</b> <a href="#l00305">BasicPolyListParser.cpp:305</a></div></div>
 <div class="ttc" id="a_basic_poly_list_parser_8cpp_adcc9b7284b86315c071505f7a3ad3d71_html_adcc9b7284b86315c071505f7a3ad3d71"><div class="ttname"><a href="../../d8/d5d/_basic_poly_list_parser_8cpp_adcc9b7284b86315c071505f7a3ad3d71.html#adcc9b7284b86315c071505f7a3ad3d71">parseBasicPolyListFromString</a></div><div class="ttdeci">BasicPolyList parseBasicPolyListFromString(std::string contents, const IdentifierHash &amp;idenMap)</div><div class="ttdef"><b>Definition</b> <a href="#l00266">BasicPolyListParser.cpp:266</a></div></div>
 <div class="ttc" id="a_basic_poly_list_parser_8hpp_html"><div class="ttname"><a href="../../d1/de7/_basic_poly_list_parser_8hpp.html">BasicPolyListParser.hpp</a></div></div>
 <div class="ttc" id="aclass_basic_poly_html"><div class="ttname"><a href="../../d3/d9f/class_basic_poly.html">BasicPoly</a></div><div class="ttdef"><b>Definition</b> <a href="../../d7/d65/_basic_poly_8hpp_source.html#l00014">BasicPoly.hpp:15</a></div></div>

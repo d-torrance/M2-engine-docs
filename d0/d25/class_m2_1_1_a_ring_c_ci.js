@@ -2,7 +2,7 @@ var class_m2_1_1_a_ring_c_ci =
 [
     [ "elem", "d0/d25/class_m2_1_1_a_ring_c_ci_af9f2ad2c8f2533d95467b3fc4ec909bf.html#af9f2ad2c8f2533d95467b3fc4ec909bf", null ],
     [ "ElementType", "d0/d25/class_m2_1_1_a_ring_c_ci_a7a2629b0f4a6cb099d7ee4571c27ee65.html#a7a2629b0f4a6cb099d7ee4571c27ee65", null ],
-    [ "ARingCCi", "d0/d25/class_m2_1_1_a_ring_c_ci_adb767175ee7790570a9a4910f85f26ec.html#adb767175ee7790570a9a4910f85f26ec", null ],
+    [ "ARingCCi", "d0/d25/class_m2_1_1_a_ring_c_ci_a47edc575d499e6c7ecbab5c6e4204ed9.html#a47edc575d499e6c7ecbab5c6e4204ed9", null ],
     [ "abs", "d0/d25/class_m2_1_1_a_ring_c_ci_a03ce69619528ba4e51f4a18ee2bf07b4.html#a03ce69619528ba4e51f4a18ee2bf07b4", null ],
     [ "abs_squared", "d0/d25/class_m2_1_1_a_ring_c_ci_ac7598555282723e8b28fce4d32ed6327.html#ac7598555282723e8b28fce4d32ed6327", null ],
     [ "add", "d0/d25/class_m2_1_1_a_ring_c_ci_a1fc294a735abf02eb148c3e0472ccc46.html#a1fc294a735abf02eb148c3e0472ccc46", null ],
@@ -59,7 +59,9 @@ var class_m2_1_1_a_ring_c_ci =
     [ "set_from_mpq", "d0/d25/class_m2_1_1_a_ring_c_ci_ad9209ba01295d0334071e7d82c6e1cc1.html#ad9209ba01295d0334071e7d82c6e1cc1", null ],
     [ "set_from_mpz", "d0/d25/class_m2_1_1_a_ring_c_ci_a24017d29fd4f7bc2167e1002b60c6446.html#a24017d29fd4f7bc2167e1002b60c6446", null ],
     [ "set_imaginary_part", "d0/d25/class_m2_1_1_a_ring_c_ci_a12b3eab0a76fa90b69ac726b7df12baa.html#a12b3eab0a76fa90b69ac726b7df12baa", null ],
+    [ "set_imaginary_part_from_doubles", "d0/d25/class_m2_1_1_a_ring_c_ci_a331edd982fd459c1977f6180b22e6396.html#a331edd982fd459c1977f6180b22e6396", null ],
     [ "set_real_part", "d0/d25/class_m2_1_1_a_ring_c_ci_ab6bd938028ad1e26767267693c12917d.html#ab6bd938028ad1e26767267693c12917d", null ],
+    [ "set_real_part_from_doubles", "d0/d25/class_m2_1_1_a_ring_c_ci_a405b8a82ba4b8a2f5d77acdcfeec0ae3.html#a405b8a82ba4b8a2f5d77acdcfeec0ae3", null ],
     [ "set_var", "d0/d25/class_m2_1_1_a_ring_c_ci_a378ed3238e278676019d642fe637a19e.html#a378ed3238e278676019d642fe637a19e", null ],
     [ "set_zero", "d0/d25/class_m2_1_1_a_ring_c_ci_af146b25512973e1900a543eca0dac582.html#af146b25512973e1900a543eca0dac582", null ],
     [ "subtract", "d0/d25/class_m2_1_1_a_ring_c_ci_a43efd7db6b316f634e6d293b7d3d1bd1.html#a43efd7db6b316f634e6d293b7d3d1bd1", null ],
